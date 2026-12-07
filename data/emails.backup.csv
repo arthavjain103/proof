@@ -1,0 +1,49 @@
+company,domain,email,type,same_domain,source_url,found_at
+Adalat AI,adalat.ai,support@adalat.ai,role,True,https://adalat.ai/,2026-12-06T12:15:23.024738+00:00
+AlgoTest,algotest.in,support@algotest.in,role,True,https://algotest.in/,2026-12-06T12:15:53.149332+00:00
+Apollo,apollofirst.xyz,talent@apollofirst.xyz,personal,True,https://apollofirst.xyz/careers,2026-12-06T12:16:38.539909+00:00
+Betterhalf,betterhalf.ai,team@aisle.co,role,False,https://betterhalf.ai/,2026-12-06T12:17:36.453913+00:00
+Betterhalf,betterhalf.ai,hello@hinge.co,role,False,https://betterhalf.ai/,2026-12-06T12:17:36.453913+00:00
+Betterhalf,betterhalf.ai,support@dilmil.co,role,False,https://betterhalf.ai/,2026-12-06T12:17:36.453913+00:00
+Betterhalf,betterhalf.ai,success@dilmil.co,personal,False,https://betterhalf.ai/,2026-12-06T12:17:36.453913+00:00
+Bolna AI,bolna.ai,1-hello@bolna.ai,personal,True,https://bolna.ai/contact-us,2026-12-06T12:18:49.767306+00:00
+Bolna AI,bolna.ai,hello@bolna.ai,role,True,https://bolna.ai/contact-us,2026-12-06T12:18:49.767306+00:00
+Bolna AI,bolna.ai,5-hello@bolna.ai,personal,True,https://bolna.ai/contact-us,2026-12-06T12:18:49.767306+00:00
+Bolna AI,bolna.ai,prateek@company.com,personal,False,https://bolna.ai/contact-us,2026-12-06T12:18:49.767306+00:00
+BusinessOnBot,businessonbot.com,support@businessonbot.com,role,True,https://businessonbot.com/privacy-policy,2026-12-06T12:19:41.711156+00:00
+Cardboard,cardboard.ai,humans@cardboard.ai,personal,True,https://cardboard.ai/,2026-12-06T12:20:15.375061+00:00
+Cardboard,cardboard.ai,john@example.com,personal,False,https://cardboard.ai/,2026-12-06T12:20:15.375061+00:00
+Cardboard,cardboard.ai,sam@northwind.co,personal,False,https://cardboard.ai/,2026-12-06T12:20:15.375061+00:00
+Cardboard,cardboard.ai,ishan@cardboard.ai,personal,True,https://cardboard.ai/.well-known/security.txt,2026-12-06T12:20:15.375061+00:00
+Clinikally,clinikally.com,support@clinikally.com,role,True,https://clinikally.com/,2026-12-06T12:21:01.870154+00:00
+Codingal,codingal.com,billing@codingal.com,role,True,https://codingal.com/,2026-12-06T12:21:19.413559+00:00
+Codingal,codingal.com,u003ebilling@codingal.com,personal,True,https://codingal.com/,2026-12-06T12:21:19.413559+00:00
+Codingal,codingal.com,u003esupport@codingal.com,personal,True,https://codingal.com/,2026-12-06T12:21:19.413559+00:00
+Codingal,codingal.com,support@codingal.com,role,True,https://codingal.com/,2026-12-06T12:21:19.413559+00:00
+Coulomb AI,coulomb.ai,info@coulomb.ai,role,True,https://coulomb.ai/,2026-12-06T12:21:51.880249+00:00
+FrontPage,front.page,contact@front.page,role,True,https://front.page/,2026-12-06T12:22:26.082579+00:00
+GroMo,gromo.in,contact@gromo.in,role,True,https://gromo.in/,2026-12-06T12:23:45.660324+00:00
+GroMo,gromo.in,support@gromo.in,role,True,https://gromo.in/privacy-policy,2026-12-06T12:23:45.660324+00:00
+IMT Care,imt.care,connect@imt.care,personal,True,https://imt.care/,2026-12-06T12:24:28.617483+00:00
+IMT Care,imt.care,hr@imt.care,role,True,https://imt.care/about,2026-12-06T12:24:28.617483+00:00
+IMT Care,imt.care,query@imt.care,personal,True,https://imt.care/privacy-policy,2026-12-06T12:24:28.617483+00:00
+Infer,infer.so,vaibhav@infer.so,personal,True,https://infer.so/,2026-12-06T12:25:24.780796+00:00
+Infer,infer.so,suneel@infer.so,personal,True,https://infer.so/privacy-policy,2026-12-06T12:25:24.780796+00:00
+Infer,infer.so,privacy@infer.so,role,True,https://infer.so/privacy-policy,2026-12-06T12:25:24.780796+00:00
+Infer,infer.so,legal@infer.so,role,True,https://infer.so/terms,2026-12-06T12:25:24.780796+00:00
+InferEdge,inferedge.com,sales@inferedge.com,role,True,https://inferedge.com/,2026-12-06T12:26:05.742037+00:00
+InferEdge,inferedge.com,support@inferedge.com,role,True,https://inferedge.com/,2026-12-06T12:26:05.742037+00:00
+InferEdge,inferedge.com,legal@inferedge.com,role,True,https://inferedge.com/contact,2026-12-06T12:26:05.742037+00:00
+Infinity,infinityapp.in,support@infinityapp.in,role,True,https://infinityapp.in/,2026-12-06T12:26:41.398142+00:00
+Kalam Labs,kalamlabs.in,support@kalamlabs.in,role,True,https://kalamlabs.in/privacy,2026-12-06T12:27:20.603707+00:00
+Kodo,kodo.com,richard@acme.com,personal,False,https://kodo.com/,2026-12-06T12:28:05.175891+00:00
+Lab0,lab0.ai,founders@lab0.ai,role,True,https://lab0.ai/,2026-12-06T12:29:13.052497+00:00
+RocketSDR,rocketsdr.ai,contact@rocketsdr.ai,role,True,https://rocketsdr.ai/about,2026-12-06T12:31:36.539365+00:00
+RocketSDR,rocketsdr.ai,dpo@rocketsdr.ai,personal,True,https://rocketsdr.ai/privacy,2026-12-06T12:31:36.539365+00:00
+RocketSDR,rocketsdr.ai,legal@rocketsdr.ai,role,True,https://rocketsdr.ai/privacy,2026-12-06T12:31:36.539365+00:00
+ShortLoop,shortloop.dev,vish@shortloop.ai,personal,False,https://shortloop.dev/,2026-12-06T12:32:37.656686+00:00
+ShortLoop,shortloop.dev,u003efounders@shortloop.dev,personal,True,https://shortloop.dev/privacy,2026-12-06T12:32:37.656686+00:00
+ShortLoop,shortloop.dev,founders@shortloop.dev,role,True,https://shortloop.dev/privacy,2026-12-06T12:32:37.656686+00:00
+SuperKalam,superkalam.com,hello@superkalam.com,role,True,https://superkalam.com/,2026-12-06T12:33:10.945586+00:00
+SuperKalam,superkalam.com,ask@superkalam.com,personal,True,https://superkalam.com/,2026-12-06T12:33:10.945586+00:00
+SuperKalam,superkalam.com,ankit@kalam.in,personal,False,https://superkalam.com/privacy-policy,2026-12-06T12:33:10.945586+00:00

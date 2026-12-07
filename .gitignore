@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PIPFILE.lock
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Backend specific
+backend/uploads/*.pdf
+backend/data/*.json
+
+# Frontend (Node)
+gofro/node_modules/
+gofro/dist/
+gofro/build/
+gofro/.next/
+gofro/out/
+gofro/.cache/
+gofro/npm-debug.log*
+gofro/yarn-debug.log*
+gofro/yarn-error.log*
+gofro/.pnp
+gofro/.pnp.js
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Cache
+data/cache/*.txt
+data/cache/*.json
+
+# Keep CSV files (they're important data!)
+# DO NOT ignore:
+# *.csv - We need these!
+
+# Ignore specific large files if needed
+# but keep the important CSVs like:
+# - serper_filtered_emails.csv
+# - verified_emails.csv
+# - companies.csv
+
+# OS
+Thumbs.db

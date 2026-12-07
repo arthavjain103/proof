@@ -1,0 +1,239 @@
+﻿rank,company,founders,domain,mx_found,primary_mx,smtp_probe,exact_web_verified,recommended_emails,confidence,outreach_tier
+4,Betterhalf,"Pawan Gupta, Rahul Namdev",betterhalf.ai,True,aspmx.l.google.com,rejects_fake,pawan@betterhalf.ai,pawan@betterhalf.ai,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+13,GroMo,"Ankit Khandelwal, Darpan Khurana",gromo.in,True,aspmx.l.google.com,rejects_fake,,ankit.khandelwal@gromo.in,high_snippet_match,Tier_1A_WebVerified_StrictServer
+20,Lab0,"Onkar Borade, Lakshya Gupta, Sujay Srivastava",lab0.ai,True,aspmx.l.google.com,rejects_fake,onkar@lab0.ai,onkar@lab0.ai,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+23,Neodocs,"Nikunj Malpani, Pratik Lodha, Anurag Meena",neodocs.in,True,mx.zoho.in,rejects_fake,nikunj@neodocs.in; pratik@neodocs.in; anurag@neodocs.in,nikunj@neodocs.in; pratik@neodocs.in; anurag@neodocs.in,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+24,Optifye,"Kushal Mohta, Vivaan Baid",optifye.ai,True,SMTP.GOOGLE.COM,rejects_fake,,kushal@optifye.ai,high_snippet_match,Tier_1A_WebVerified_StrictServer
+31,SureBright,"Manish Chauhan, Sanket Munjal",surebright.com,True,surebright-com.mail.protection.outlook.com,rejects_fake,,manish@surebright.com,high_snippet_match,Tier_1A_WebVerified_StrictServer
+32,Weekday,"Amit Singh, Chetan Dalal, Anubhav Malik",weekday.works,True,aspmx.l.google.com,rejects_fake,amit@weekday.works,amit@weekday.works,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+34,Binks,"Aamna Khan, Raj Vardhan",getbinks.com,True,aspmx.l.google.com,rejects_fake,,aamna@getbinks.com,high_snippet_match,Tier_1A_WebVerified_StrictServer
+35,Cashfree Payments,"Akash Sinha, Reeju Datta",cashfree.com,True,smtp.google.com,rejects_fake,akash@cashfree.com; reeju@cashfree.com,akash@cashfree.com; reeju@cashfree.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+41,Vahan,Madhav Krishna,vahan.ai,True,ASPMX.L.GOOGLE.COM,rejects_fake,,madhav@vahan.ai,high_snippet_match,Tier_1A_WebVerified_StrictServer
+44,Lokal,"Jani Pasha, Vipul Chaudhary",getlokalapp.com,True,smtp.google.com,rejects_fake,jani@getlokalapp.com,jani@getlokalapp.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+49,Groww,"Lalit Keshre, Harsh Jain, Ishan Bansal, Neeraj Singh",groww.in,True,smtp.google.com,rejects_fake,lalit.keshre@groww.in; harsh.jain@groww.in,lalit.keshre@groww.in; harsh.jain@groww.in,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+50,Drip Capital,"Pushkar Mukewar, Neil Shah",dripcapital.com,True,aspmx.l.google.com,rejects_fake,pushkar@dripcapital.com; pmukewar@dripcapital.com,pushkar@dripcapital.com; pmukewar@dripcapital.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+52,AppX,"Sameer Sadana, Anuj Gupta",appx.co.in,True,mx.zoho.in,rejects_fake,,sameer@appx.co.in,high_snippet_match,Tier_1A_WebVerified_StrictServer
+59,Clueso,"Akash Anand, Neel Balar, Prajwal Prakash",clueso.io,True,aspmx.l.google.com,rejects_fake,,akash@clueso.io,high_snippet_match,Tier_1A_WebVerified_StrictServer
+69,FunctionUp (FanPlay),"Bharat Gupta, Pritesh Kumar",functionup.org,True,smtp.google.com,rejects_fake,,bharat@functionup.org,high_snippet_match,Tier_1A_WebVerified_StrictServer
+74,Karbon Card,"Pei-fu Hsieh, Kartik Jain, Sunil Kumar",karboncard.com,True,karboncard-com.mail.protection.outlook.com,rejects_fake,,peifu.hsieh@karboncard.com,high_snippet_match,Tier_1A_WebVerified_StrictServer
+76,marketfeed,"Sharique Samsudheen, Sooraj Elamana",marketfeed.com,True,aspmx.l.google.com,rejects_fake,sharique@marketfeed.com,sharique@marketfeed.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+85,Pragmatic Leaders (Ankai Inc),Talvinder Singh,pragmaticleaders.io,True,mx.zoho.com,rejects_fake,,talvinder@pragmaticleaders.io,high_snippet_match,Tier_1A_WebVerified_StrictServer
+110,Acko,"Varun Dua, Ruchi Deepak",acko.com,True,aspmx.l.google.com,rejects_fake,varun@acko.com; varun.dua@acko.com,varun@acko.com; varun.dua@acko.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+111,AGNIT Semiconductors,"Hareesh Chandrasekar, Muralidharan R",agnitsemi.com,True,agnitsemi-com.mail.protection.outlook.com,rejects_fake,hareesh@agnitsemi.com,hareesh@agnitsemi.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+117,Amagi,"Baskar Subramanian, Srinivasan KA, Srividhya Srinivasan",amagi.com,True,aspmx.l.google.com,rejects_fake,baskar@amagi.com,baskar@amagi.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+119,ANSR,Lalit Ahuja,ansr.com,True,ansr-com.mail.protection.outlook.com,rejects_fake,,lalit.ahuja@ansr.com,high_snippet_match,Tier_1A_WebVerified_StrictServer
+128,Avoca,"Tyson Chen, Gabe Li",avoca.ai,True,smtp.google.com,rejects_fake,,tyson@avoca.ai,high_snippet_match,Tier_1A_WebVerified_StrictServer
+129,Axio,Leo Mavely,axiobio.com,True,ASPMX.L.GOOGLE.com,rejects_fake,leo.mavely@axiobio.com,leo.mavely@axiobio.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+132,BetterPlace,"Pravin Agarwala, Uday Bhaskarwar, Saurabh Tandon",betterplace.co.in,True,aspmx.l.google.com,rejects_fake,pravin@betterplace.co.in; saurabh@betterplace.co.in,pravin@betterplace.co.in; saurabh@betterplace.co.in,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+139,Brick&Bolt,"Jayesh Rajpurohit, Arpit Rajpurohit",bricknbolt.com,True,aspmx.l.google.com,rejects_fake,jayesh@bricknbolt.com,jayesh@bricknbolt.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+144,Captain Fresh,Utham Gowda,captainfresh.in,True,aspmx.l.google.com,rejects_fake,utham@captainfresh.in,utham@captainfresh.in,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+145,CareStack,"Abhilash Krishna, Mark Thomas",carestack.com,True,aspmx.l.google.com,rejects_fake,akrishna@carestack.com,akrishna@carestack.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+147,ChargeBee,"Krish Subramanian, Rajaraman Santhanam, KP Saravanan, Thiyagarajan T",chargebee.com,True,aspmx.l.google.com,rejects_fake,krish@chargebee.com,krish@chargebee.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+151,CityMall,"Angad Kikla, Divij Goyal",citymall.live,True,aspmx.l.google.com,rejects_fake,angad@citymall.live,angad@citymall.live,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+152,CleverTap,"Sunil Thomas, Anand Jain, Suresh Kondamudi",clevertap.com,True,aspmx.l.google.com,rejects_fake,,sunil@clevertap.com,high_snippet_match,Tier_1A_WebVerified_StrictServer
+153,Cogoport,"Purnendu Shekhar, Harsh Vardhan",cogoport.com,True,cogoport-com.mail.protection.outlook.com,rejects_fake,purnendu.shekhar@cogoport.com,purnendu.shekhar@cogoport.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+158,Firecrawl,"Caleb Peffer, Eric Ciarla, Nicolas Silberstein Camara",firecrawl.dev,True,smtp.google.com,rejects_fake,caleb@firecrawl.dev,caleb@firecrawl.dev,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+163,Jupiter,Jitendra Gupta,jupiter.money,True,jupitermoney.in.tmes-in.trendmicro.com,rejects_fake,,jitendra.gupta@jupiter.money,high_snippet_match,Tier_1A_WebVerified_StrictServer
+168,Loco,"Anirudh Pandita, Ashwin Suresh",loco.gg,True,aspmx.l.google.com,rejects_fake,,anirudh.pandita@loco.gg,high_snippet_match,Tier_1A_WebVerified_StrictServer
+173,Pocket Aces,"Aditi Shrivastava, Anirudh Pandita, Ashwin Suresh",pocketaces.in,True,aspmx.l.google.com,rejects_fake,,aditi.shrivastava@pocketaces.in,high_snippet_match,Tier_1A_WebVerified_StrictServer
+179,Tensorwave,"Darrick Horton, Jeff Tatarchuk, Piotr Niedzwiedz",tensorwave.com,True,tensorwave-com.mail.protection.outlook.com,rejects_fake,darrick@tensorwave.com,darrick@tensorwave.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+180,Toddle,"Deepanshu Arora, Parita Parekh",toddleapp.com,True,aspmx.l.google.com,rejects_fake,deepanshu@toddleapp.com; deepanshu_arora@toddleapp.com,deepanshu@toddleapp.com; deepanshu_arora@toddleapp.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+183,WeRize,"Vishal Chopra, Himanshu Gupta, Manish Sahni",werize.com,True,aspmx.l.google.com,rejects_fake,,vishal@werize.com,high_snippet_match,Tier_1A_WebVerified_StrictServer
+184,Wigzo,"Umair Mohammed, Mohammed Rafiq, Himanshu Mahajan",wigzo.com,True,aspmx.l.google.com,rejects_fake,umair@wigzo.com,umair@wigzo.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+186,Yulu,"Amit Gupta, RK Misra, Hemant Subramanian, Naveen Dachuri",yulu.bike,True,aspmx.l.google.com,rejects_fake,amit@yulu.bike,amit@yulu.bike,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+189,99designs,"Matt Mickiewicz, Mark Harbottle",99designs.com,True,eu-smtp-inbound-1.mimecast.com,rejects_fake,matt@99designs.com,matt@99designs.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+196,Ada Support,"Mike Murchison, David Hariri",ada.cx,True,smtp.google.com,rejects_fake,mike.murchison@ada.cx,mike.murchison@ada.cx,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+199,AdiOS,Malay Baral,adiosplat.io,True,aspmx.l.google.com,rejects_fake,malay@adiosplat.io,malay@adiosplat.io,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+202,Adya Designs,Vaishali Jain,adyadesigns.in,True,mx.zoho.in,rejects_fake,,vaishali@adyadesigns.in,high_snippet_match,Tier_1A_WebVerified_StrictServer
+204,Agave,"Tom Murphy, Ryan Chan",agaveapi.com,True,aspmx.l.google.com,rejects_fake,tom@agaveapi.com,tom@agaveapi.com,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+213,Algolia,"Nicolas Dessaigne, Julien Lemoine",algolia.com,True,aspmx3.googlemail.com,rejects_fake,,nicolas@algolia.com,high_snippet_match,Tier_1A_WebVerified_StrictServer
+220,Anar,"Nishank Jain, Sanjay Bhargava",anar.biz,True,aspmx.l.google.com,rejects_fake,nishank@anar.biz,nishank@anar.biz,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+225,Anyfin,"Mikael Hussain, Sven Perkmann Berglund, Filip Karlander",anyfin.com,True,aspmx.l.google.com,rejects_fake,,mikael.hussain@anyfin.com,high_snippet_match,Tier_1A_WebVerified_StrictServer
+242,Astral,Charlie Marsh,astral.sh,True,aspmx.l.google.com,rejects_fake,charlie@astral.sh,charlie@astral.sh,high_exact_web_match,Tier_1A_WebVerified_StrictServer
+250,AUS,"Vipul Singh, Suhas Banshiwala",aus.co.in,True,aus-co-in.mail.protection.outlook.com,rejects_fake,,vipul@aus.co.in,high_snippet_match,Tier_1A_WebVerified_StrictServer
+2,AlgoTest,"Raghav Malik, Rajat Jaiswal",algotest.in,True,aspmx.l.google.com,catch_all,raghav@algotest.in,raghav@algotest.in,high_exact_web_match,Tier_1B_WebVerified
+6,BusinessOnBot,"Kirushanth Kumar, Mohit Kumar, Aditya Chintapalli, Praveen Prashant",businessonbot.com,True,aspmx.l.google.com,catch_all,,kirushanth@businessonbot.com,high_snippet_match,Tier_1B_WebVerified
+7,Cardboard,"Saksham Aggarwal, Ishan Sharma",cardboard.ai,True,aspmx.l.google.com,catch_all,saksham@cardboard.ai,saksham@cardboard.ai,high_exact_web_match,Tier_1B_WebVerified
+9,Codingal,"Vivek Prakash, Satyam Baranwal",codingal.com,True,aspmx.l.google.com,catch_all,vivek@codingal.com; vivek.prakash@codingal.com,vivek@codingal.com; vivek.prakash@codingal.com,high_exact_web_match,Tier_1B_WebVerified
+10,Coulomb AI,"Khushboo Shrivastava, Santanu Mondal",coulomb.ai,True,aspmx.l.google.com,catch_all,,khushboo@coulomb.ai,high_snippet_match,Tier_1B_WebVerified
+17,Infinity,"Sourav Choraria, Sidharth Choraria",infinityapp.in,True,smtp.google.com,catch_all,sourav@infinityapp.in,sourav@infinityapp.in,high_exact_web_match,Tier_1B_WebVerified
+21,Landeed,"Sanjay Mandava, Zeeshan Ali Khan, Jaswanth Pamulapati",landeed.com,True,aspmx.l.google.com,catch_all,,sanjay@landeed.com,high_snippet_match,Tier_1B_WebVerified
+25,PrimeVault,"Prashant Upadhyay, Akansh Jain, Vivek Kumar",primevault.com,True,smtp.google.com,catch_all,,prashant.upadhyay@primevault.com,high_snippet_match,Tier_1B_WebVerified
+26,RamAIn,"Shourya Vir Jain, Vansh Ramani",ramain.ai,True,aspmx.l.google.com,catch_all,shourya@ramain.ai,shourya@ramain.ai,high_exact_web_match,Tier_1B_WebVerified
+27,Rivia,Samay Jain,rivia.ai,True,aspmx.l.google.com,catch_all,,samay@rivia.ai,high_snippet_match,Tier_1B_WebVerified
+29,ShortLoop,"Vishnu Vinjam, Sumit Mulchandani, Deepak Thakur",shortloop.dev,True,smtp.google.com,catch_all,vishnu@shortloop.dev,vishnu@shortloop.dev,high_exact_web_match,Tier_1B_WebVerified
+30,SuperKalam,"Vimal Singh Rathore, Aseem Gupta",superkalam.com,True,smtp.google.com,catch_all,vimal@superkalam.com,vimal@superkalam.com,high_exact_web_match,Tier_1B_WebVerified
+37,Explorex,"Mainak Sarkar, Pritam Khan",explorex.co,True,aspmx.l.google.com,catch_all,mainak@explorex.co,mainak@explorex.co,high_exact_web_match,Tier_1B_WebVerified
+39,Morphle Labs,"Rohit Hiwale, Anchit Navelkar",morphlelabs.com,True,aspmx.l.google.com,catch_all,rohit@morphlelabs.com,rohit@morphlelabs.com,high_exact_web_match,Tier_1B_WebVerified
+47,ClickPe,"Shashwat Shrikhande, Saurabh Gupta",clickpe.ai,True,smtp.google.com,catch_all,,shashwat@clickpe.ai,high_snippet_match,Tier_1B_WebVerified
+48,xPay,"Aniket Gupta, Rakshit Bansal",xpaycheckout.com,True,SMTP.google.com,catch_all,aniket@xpaycheckout.com,aniket@xpaycheckout.com,high_exact_web_match,Tier_1B_WebVerified
+51,Enerjazz,"Ravi Bharihoke, Pratik",enerjazz.tech,True,aspmx.l.google.com,catch_all,ravi.bharihoke@enerjazz.tech,ravi.bharihoke@enerjazz.tech,high_exact_web_match,Tier_1B_WebVerified
+53,Better Opinions,"Samay Jain, Soumyajit Das",betteropinions.in,True,aspmx.l.google.com,catch_all,samay@betteropinions.in,samay@betteropinions.in,high_exact_web_match,Tier_1B_WebVerified
+54,BharatX,"Mehul Jindal, Shyam Murugan, Eeshan Sharma, Siddharth Venu",bharatx.tech,True,aspmx.l.google.com,catch_all,mehul@bharatx.tech,mehul@bharatx.tech,high_exact_web_match,Tier_1B_WebVerified
+58,CheqUPI,"Sudhanshu Shekhar, Manish Shukla",cheq.money,True,aspmx.l.google.com,catch_all,sudhanshu@cheq.money,sudhanshu@cheq.money,high_exact_web_match,Tier_1B_WebVerified
+60,CompUp,"Anurag Dixit, Ramesh Konatham, Anshul Mishra",compup.io,True,aspmx.l.google.com,catch_all,anurag@compup.io,anurag@compup.io,high_exact_web_match,Tier_1B_WebVerified
+64,DrDroid,"Siddarth Jain, Dipesh Mittal",drdroid.io,True,aspmx.l.google.com,catch_all,siddarth@drdroid.io; siddarth.jain@drdroid.io,siddarth@drdroid.io; siddarth.jain@drdroid.io,high_exact_web_match,Tier_1B_WebVerified
+65,Dyte,"Abhishek Kankani, Palash Golecha",dyte.io,True,route3.mx.cloudflare.net,catch_all,,abhishek.kankani@dyte.io,high_snippet_match,Tier_1B_WebVerified
+67,Floworks,"Sarthak Shrivastava, Sudipta Biswas",floworks.ai,True,aspmx.l.google.com,catch_all,,sarthak@floworks.ai,high_snippet_match,Tier_1B_WebVerified
+71,Gullak Money,"Dilip Jain, Naimisha Rao, Manthan Shah",gullak.money,True,aspmx.l.google.com,catch_all,dilip@gullak.money,dilip@gullak.money,high_exact_web_match,Tier_1B_WebVerified
+72,Ivy Homes,"Abhilash Narahari, Pritam Thakur",ivy.homes,True,smtp.google.com,catch_all,,abhilash@ivy.homes,high_snippet_match,Tier_1B_WebVerified
+78,MySivi,"Akshay Sanghai, Shivam Gupta, Anoop Jaiswal",mysivi.ai,True,aspmx.l.google.com,catch_all,akshay@mysivi.ai,akshay@mysivi.ai,high_exact_web_match,Tier_1B_WebVerified
+87,Reclaim Protocol,"Madhavan Malolan, Adithya Bhat",reclaimprotocol.org,True,aspmx.l.google.com,catch_all,madhavan@reclaimprotocol.org,madhavan@reclaimprotocol.org,high_exact_web_match,Tier_1B_WebVerified
+90,SalaryBox,"Nikhil Goel, Peeyush Goyal",salarybox.in,True,aspmx.l.google.com,catch_all,nikhil@salarybox.in,nikhil@salarybox.in,high_exact_web_match,Tier_1B_WebVerified
+91,SALT,"Ankit Gera, Udita Pal",salt.pe,True,smtp.google.com,catch_all,ankit@salt.pe,ankit@salt.pe,high_exact_web_match,Tier_1B_WebVerified
+100,Unschool,"Narayanan S, Rahul Varma",unschool.in,True,aspmx.l.google.com,catch_all,narayanan@unschool.in,narayanan@unschool.in,high_exact_web_match,Tier_1B_WebVerified
+105,Scripbox,"Ashok Kumar, Sanjiv Singhal, Atul Shinghal",scripbox.com,True,ASPMX.L.GOOGLE.com,catch_all,ashok.kumar@scripbox.com; sanjiv.singhal@scripbox.com,ashok.kumar@scripbox.com; sanjiv.singhal@scripbox.com,high_exact_web_match,Tier_1B_WebVerified
+106,SentiLink,"Naftali Harris, Max Blumenfeld",sentilink.com,True,aspmx.l.google.com,catch_all,naftali@sentilink.com,naftali@sentilink.com,high_exact_web_match,Tier_1B_WebVerified
+107,100ms,"Kshitij Gupta, Aniket Bajpai, Sarvesh Dwivedi",100ms.ai,True,aspmx.l.google.com,catch_all,kshitij@100ms.ai,kshitij@100ms.ai,high_exact_web_match,Tier_1B_WebVerified
+112,Agrostar,"Shardul Sheth, Sitanshu Sheth",agrostar.in,True,aspmx.l.google.com,catch_all,,shardul.sheth@agrostar.in,high_snippet_match,Tier_1B_WebVerified
+114,Akto,"Ankita Gupta, Avneesh Kumar",akto.io,True,aspmx.l.google.com,catch_all,ankita@akto.io,ankita@akto.io,high_exact_web_match,Tier_1B_WebVerified
+122,Appsmith,"Abhishek Nayak, Arpit Mohan, Nikhil Nandagopal",appsmith.com,True,aspmx.l.google.com,catch_all,abhishek@appsmith.com,abhishek@appsmith.com,high_exact_web_match,Tier_1B_WebVerified
+133,Binocs,"Tonmoy Shingal, Pankaj Jaiswal",binocs.co,True,aspmx.l.google.com,catch_all,tonmoy@binocs.co,tonmoy@binocs.co,high_exact_web_match,Tier_1B_WebVerified
+135,BlackBuck,"Rajesh Yabaji, Chanakya Hridaya, Ramasubramaniam B",blackbuck.com,True,aspmx.l.google.com,catch_all,rajesh@blackbuck.com; chanakya@blackbuck.com,rajesh@blackbuck.com; chanakya@blackbuck.com,high_exact_web_match,Tier_1B_WebVerified
+136,Bluestone,Gaurav Singh Kushwaha,bluestone.com,True,aspmx.l.google.com,catch_all,,gaurav.kushwaha@bluestone.com,high_snippet_match,Tier_1B_WebVerified
+137,Book My Show,"Ashish Hemrajani, Parikshit Dar, Rajesh Balpande",bookmyshow.com,True,aspmx.l.google.com,catch_all,,ashish.hemrajani@bookmyshow.com,high_snippet_match,Tier_1B_WebVerified
+142,BRND.ME,Ananth Narayanan,mensabrands.com,True,aspmx.l.google.com,catch_all,,ananth@mensabrands.com,high_snippet_match,Tier_1B_WebVerified
+143,BrowserStack,"Ritesh Arora, Nakul Aggarwal",browserstack.com,True,smtp.google.com,catch_all,ritesh@browserstack.com; ritesh.arora@browserstack.com; nakul@browserstack.com,ritesh@browserstack.com; ritesh.arora@browserstack.com; nakul@browserstack.com,high_exact_web_match,Tier_1B_WebVerified
+148,CheQ,Aditya Soni,cheq.one,True,aspmx.l.google.com,catch_all,aditya@cheq.one,aditya@cheq.one,high_exact_web_match,Tier_1B_WebVerified
+150,Chronicle,"Mayuresh Patole, Tejas Gawande",chroniclehq.com,True,aspmx.l.google.com,catch_all,,mayuresh@chroniclehq.com,high_snippet_match,Tier_1B_WebVerified
+159,Gumloop,"Max Brodeur-Urbas, Rahul Behal",gumloop.com,True,aspmx.l.google.com,catch_all,max@gumloop.com,max@gumloop.com,high_exact_web_match,Tier_1B_WebVerified
+165,Licious,"Abhay Hanjura, Vivek Gupta",licious.in,True,aspmx.l.google.com,catch_all,abhay@licious.in; vivek@licious.in,abhay@licious.in; vivek@licious.in,high_exact_web_match,Tier_1B_WebVerified
+166,LoanTap,"Satyam Kumar, Vikas Kumar",loantap.in,True,aspmx.l.google.com,catch_all,,satyam@loantap.in,high_snippet_match,Tier_1B_WebVerified
+188,8i Ventures,Vikram Chachra,8ivc.com,True,aspmx.l.google.com,catch_all,,vikram@8ivc.com,high_snippet_match,Tier_1B_WebVerified
+194,Actioneer,"Sashank Vandrangi, Vivek Ramachandran",actioneer.com,True,aspmx.l.google.com,port25_blocked,,sashank@actioneer.com,high_snippet_match,Tier_1B_WebVerified
+201,AdRoll,"Aaron Bell, Jared Kopf",adroll.com,True,aspmx.l.google.com,catch_all,aaron@adroll.com,aaron@adroll.com,high_exact_web_match,Tier_1B_WebVerified
+206,Airbyte,"Michel Tricot, John Lafleur",airbyte.io,True,aspmx.l.google.com,catch_all,michel@airbyte.io,michel@airbyte.io,high_exact_web_match,Tier_1B_WebVerified
+224,Anthropic,"Dario Amodei, Daniela Amodei",anthropic.com,True,aspmx.l.google.com,catch_all,,dario@anthropic.com,high_snippet_match,Tier_1B_WebVerified
+238,ASCENDARA,"Anuj Kathuria, Gurpreet Kaur",ascendara.org,True,mx1.hostinger.com,port25_blocked,anuj.kathuria@ascendara.org; gurpreet.kaur@ascendara.org,anuj.kathuria@ascendara.org; gurpreet.kaur@ascendara.org,high_exact_web_match,Tier_1B_WebVerified
+241,Assembly AI,Dylan Fox,assemblyai.com,True,aspmx.l.google.com,catch_all,dylan@assemblyai.com; dylan.fox@assemblyai.com; dfox@assemblyai.com,dylan@assemblyai.com; dylan.fox@assemblyai.com; dfox@assemblyai.com,high_exact_web_match,Tier_1B_WebVerified
+244,Atlassian,"Mike Cannon-Brookes, Scott Farquhar",atlassian.com,True,mxb-001d9801.gslb.pphosted.com,catch_all,mike@atlassian.com; scott@atlassian.com,mike@atlassian.com; scott@atlassian.com,high_exact_web_match,Tier_1B_WebVerified
+247,Audify Tech Private Limited,"Ashish Patel, Himanshu Gouda, Sudhanshu Gouda",audifytech.com,True,aspmx.l.google.com,catch_all,,ashish@audifytech.com,high_snippet_match,Tier_1B_WebVerified
+249,Aura,Hari Ravichandran,aura.com,True,mxb-002d6401.gslb.pphosted.com,catch_all,hari@aura.com; hari.ravichandran@aura.com,hari@aura.com; hari.ravichandran@aura.com,high_exact_web_match,Tier_1B_WebVerified
+1,Adalat AI,Utkarsh Saxena,adalat.ai,True,smtp.google.com,rejects_fake,,utkarsh@adalat.ai; utkarsh.saxena@adalat.ai,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+8,Clinikally,Arjun Soin,clinikally.com,True,aspmx.l.google.com,rejects_fake,,arjun@clinikally.com; arjun.soin@clinikally.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+12,GoSats,"Roshni Aslam, Roshan Aslam",gosats.io,True,aspmx.l.google.com,rejects_fake,,roshni@gosats.io; roshni.aslam@gosats.io,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+19,Kodo,"Deepti Sanghi, Gaurav Thapa",kodo.com,True,kodo-com.mail.protection.outlook.com,rejects_fake,,deepti@kodo.com; deepti.sanghi@kodo.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+36,Cityfurnish,"Neerav Jain, Saurabh Gupta, Vinit Jain",cityfurnish.com,True,aspmx.l.google.com,rejects_fake,,neerav@cityfurnish.com; neerav.jain@cityfurnish.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+38,FamPay,"Sambhav Jain, Kush Taneja",fampay.in,True,aspmx.l.google.com,rejects_fake,,sambhav@fampay.in; sambhav.jain@fampay.in,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+45,Helloverify,"Karan Mirchandani, Varun Mirchandani",helloverify.ae,True,helloverify-ae.mail.protection.outlook.com,rejects_fake,,karan@helloverify.ae; karan.mirchandani@helloverify.ae,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+46,Aravolta,"Deepak Kumar, Ravi Ranjan",aravolta.com,True,smtp.google.com,rejects_fake,,deepak@aravolta.com; deepak.kumar@aravolta.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+56,Blitzllama,"Rahul Mallapur, Joel Koshy, Bently Nixon",blitzllama.com,True,aspmx.l.google.com,rejects_fake,,rahul@blitzllama.com; rahul.mallapur@blitzllama.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+66,Fieldproxy,"Swaroop Vijayakumar, Balakrishna Balasubramanian",fieldproxy.ai,True,aspmx.l.google.com,rejects_fake,,swaroop@fieldproxy.ai; swaroop.vijayakumar@fieldproxy.ai,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+70,GimBooks,Yashraj Nayak,gimbooks.com,True,mx.zoho.com,rejects_fake,,yashraj@gimbooks.com; yashraj.nayak@gimbooks.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+73,Kaagaz,"Snehanshu Gandhi, Tamanjit Bindra, Gaurav Shrishrimal",kaagaz.app,True,aspmx.l.google.com,rejects_fake,,snehanshu@kaagaz.app; snehanshu.gandhi@kaagaz.app,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+81,ODWEN,"Priyansh Jain, Sonal Jain",odwen.co.in,True,odwen-co-in.mail.protection.outlook.com,rejects_fake,,priyansh@odwen.co.in; priyansh.jain@odwen.co.in,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+86,RDash,"Karan Arora, Shubham Jain",rdash.io,True,aspmx.l.google.com,rejects_fake,,karan@rdash.io; karan.arora@rdash.io,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+92,SaveIN,"Jitin Bhasin, Pankaj Makkar, Anurag Varma",savein.money,True,aspmx.l.google.com,rejects_fake,,jitin@savein.money; jitin.bhasin@savein.money,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+93,Slidely AI,"Tomer Dean, Elad Aviv",slidely.ai,True,slidely-ai.mail.protection.outlook.com,rejects_fake,,tomer@slidely.ai; tomer.dean@slidely.ai,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+98,Swipe,"Ankit Chhajer, Sri Teja Allaparthi",getswipe.in,True,aspmx.l.google.com,rejects_fake,,ankit@getswipe.in; ankit.chhajer@getswipe.in,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+102,Microcom,Greg Smith,microcom.ca,True,mx-cluster-ca01.hornetsecurity.com,rejects_fake,,greg@microcom.ca; greg.smith@microcom.ca,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+104,InterviewSparrow,"Shihab Muhammed, Sajin Ibrahim",interviewsparrow.ai,True,mx1.privateemail.com,rejects_fake,,shihab@interviewsparrow.ai; shihab.muhammed@interviewsparrow.ai,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+109,Aavenir,"Sunil Kansal, Jignesh Shah",aavenir.com,True,aavenir-com.mail.protection.outlook.com,rejects_fake,,sunil@aavenir.com; sunil.kansal@aavenir.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+115,Aktoria Robotics,"Rohan Sharma, Vikram Singh",aktoria.com,True,smtp.google.com,rejects_fake,,rohan@aktoria.com; rohan.sharma@aktoria.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+116,Ally,Vetri Vellore,ally.io,True,microsoft-com.mail.protection.outlook.com,rejects_fake,,vetri@ally.io; vetri.vellore@ally.io,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+120,ApnaMart,"Abhishek Bansal, Chetan Garg",apnamart.in,True,aspmx.l.google.com,rejects_fake,,abhishek@apnamart.in; abhishek.bansal@apnamart.in,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+125,Astro,"Vincent Tjendra, Marcella Hendra, Jessica Lin",astronauts.id,True,aspmx.l.google.com,rejects_fake,,vincent@astronauts.id; vincent.tjendra@astronauts.id,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+130,Bachatt,"Anurag Jain, Chirag Jain",bachatt.app,True,aspmx.l.google.com,rejects_fake,,anurag@bachatt.app; anurag.jain@bachatt.app,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+131,BestDoc,"Afsal Salu, Fayaz Bin Abdu, Soudabi",bestdocapp.com,True,aspmx.l.google.com,rejects_fake,,afsal@bestdocapp.com; afsal.salu@bestdocapp.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+138,Bounce,"Vivekananda Hallekere, Anil G, Varun Agni",bounceinfinity.com,True,aspmx.l.google.com,rejects_fake,,vivekananda@bounceinfinity.com; vivekananda.hallekere@bounceinfinity.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+146,CasaOne,"Shashank P S, Bharath Gowda, Krishna Chaitanya",casaone.com,True,aspmx.l.google.com,rejects_fake,,shashank@casaone.com; shashank.s@casaone.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+155,Elixiir Foods,"Saurabh Jain, Ankit Jain",elixiirfoods.com,True,elixiirfoods-com.mail.protection.outlook.com,rejects_fake,,saurabh@elixiirfoods.com; saurabh.jain@elixiirfoods.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+156,Exponent Energy,"Arun Vinayak, Sanjay Byalal",exponent.energy,True,aspmx.l.google.com,rejects_fake,,arun@exponent.energy; arun.vinayak@exponent.energy,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+157,Fingerprint,"Dan Broten, Valentin Vasilyev",fingerprint.com,True,aspmx.l.google.com,rejects_fake,,dan@fingerprint.com; dan.broten@fingerprint.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+160,Hexa,"Ankur Gigras, Choudhary Chandan, Piyush Kumar",hexahealth.com,True,aspmx.l.google.com,rejects_fake,,ankur@hexahealth.com; ankur.gigras@hexahealth.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+161,Iambic,"Thomas Miller, Fred Manby",iambic.ai,True,iambic-ai.mail.protection.outlook.com,rejects_fake,,thomas@iambic.ai; thomas.miller@iambic.ai,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+162,IndiaGold,"Deepak Abbot, Nitin Misra",indiagold.co,True,aspmx.l.google.com,rejects_fake,,deepak@indiagold.co; deepak.abbot@indiagold.co,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+164,Kuku,"Lal Chand Bisu, Vikas Goyal, Vinod Kumar Meena",kukufm.com,True,aspmx.l.google.com,rejects_fake,,lal@kukufm.com; lal.bisu@kukufm.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+171,Open,"Anish Achuthan, Mabel Chacko, Ajeesh Achuthan, Deena Jacob",openmoney.co,True,aspmx.l.google.com,rejects_fake,,anish@openmoney.co; anish.achuthan@openmoney.co,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+175,R for Rabbit,"Kinjal Popat, Gautam Arora",rforrabbit.com,True,rforrabbit-com.mail.protection.outlook.com,rejects_fake,,kinjal@rforrabbit.com; kinjal.popat@rforrabbit.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+176,Rozana,"Anukriti Vyas, Adarsh Menon, Praveen Kumar",rozana.in,True,aspmx.l.google.com,rejects_fake,,anukriti@rozana.in; anukriti.vyas@rozana.in,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+177,Scimplify,"Salil Srivastava, Sachin Nagar",scimplify.com,True,aspmx.l.google.com,rejects_fake,,salil@scimplify.com; salil.srivastava@scimplify.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+181,ToneTag,"Kumar Abhishek, Vivek Kumar Singh",tonetag.com,True,tonetag-com.mail.protection.outlook.com,rejects_fake,,kumar@tonetag.com; kumar.abhishek@tonetag.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+182,Tracxn,"Neha Singh, Abhishek Goyal",tracxn.com,True,aspmx.l.google.com,rejects_fake,,neha@tracxn.com; neha.singh@tracxn.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+185,Wiom,"Satyam Darmora, Nishit Garg, Ashutosh Singh, Mahendra Pratap",i2e1.com,True,aspmx.l.google.com,rejects_fake,,satyam@i2e1.com; satyam.darmora@i2e1.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+187,1Password,"Dave Teare, Sara Teare, Roustem Karimov, Natalia Karimova",1password.com,True,aspmx.l.google.com,rejects_fake,,dave@1password.com; dave.teare@1password.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+192,Acalvio,"Ramadorai Sundar, Sridhar Subramanian",acalvio.com,True,aspmx.l.google.com,rejects_fake,,ramadorai@acalvio.com; ramadorai.sundar@acalvio.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+200,AdMob,Omar Hamoui,admob.com,True,smtp.google.com,rejects_fake,,omar@admob.com; omar.hamoui@admob.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+203,AegisAI,Ryan M.,aegisai.ai,True,aspmx.l.google.com,rejects_fake,,ryan@aegisai.ai; ryan.m@aegisai.ai,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+208,Akalpam,Govind Yadav,akalpam.com,True,eforward1.registrar-servers.com,rejects_fake,,govind@akalpam.com; govind.yadav@akalpam.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+209,Akasa Air,"Aditya Ghosh, Rakesh Jhunjhunwala, Vinay Dube",akasaair.com,True,akasaair-com.mail.protection.outlook.com,rejects_fake,,aditya@akasaair.com; aditya.ghosh@akasaair.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+211,AlcorOne Solutions,Gogineni Kalyaan Kumar,alcorone.com,True,SMTP.GOOGLE.com,rejects_fake,,gogineni@alcorone.com; gogineni.kumar@alcorone.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+214,All Gifted School,Pamela Lim,allgifted.com,True,mx1.privateemail.com,rejects_fake,,pamela@allgifted.com; pamela.lim@allgifted.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+219,Amobee,"Zohar Levkovitz, Saul Gitlin",amobee.com,True,usb-smtp-inbound-2.mimecast.com,rejects_fake,,zohar@amobee.com; zohar.levkovitz@amobee.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+221,Anchor FM,"Michael Mignano, Nir Zicherman",anchor.fm,True,aspmx.l.google.com,rejects_fake,,michael@anchor.fm; michael.mignano@anchor.fm,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+222,Ando,"David Chang, Luke Saunders",ando.so,True,aspmx.l.google.com,rejects_fake,,david@ando.so; david.chang@ando.so,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+223,Anemoi,Jatin Bhutani,anemoi.in,True,route1.mx.cloudflare.net,rejects_fake,,jatin@anemoi.in; jatin.bhutani@anemoi.in,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+226,Aorato,"Idan Plotnik, Michael Dolinsky, Ohad Plotnik",microsoft.com,True,microsoft-com.mail.protection.outlook.com,rejects_fake,,idan@microsoft.com; idan.plotnik@microsoft.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+228,Aptly,"Danny Hernandez, Eric Nelson",getaptly.com,True,getaptly-com.mail.protection.outlook.com,rejects_fake,,danny@getaptly.com; danny.hernandez@getaptly.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+230,Architectlabs,Prashant Jain,architectlabs.com,True,smtp.google.com,rejects_fake,,prashant@architectlabs.com; prashant.jain@architectlabs.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+232,ARDEL Business Consulting,Salem Mani Thodi,ardel.in,True,aspmx.l.google.com,rejects_fake,,salem@ardel.in; salem.thodi@ardel.in,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+234,Armadin,Karan Sharma,armadin.com,True,aspmx.l.google.com,rejects_fake,,karan@armadin.com; karan.sharma@armadin.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+243,Atira,Amit Sharma,atira.ai,True,atira-ai.mail.protection.outlook.com,rejects_fake,,amit@atira.ai; amit.sharma@atira.ai,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+245,Atrato,"Rogério Santos, Ricardo B.",atratopago.com,True,aspmx.l.google.com,rejects_fake,,rogrio@atratopago.com; rogrio.santos@atratopago.com,medium_mx_valid_pattern,Tier_2A_Pattern_StrictServer
+3,Apollo,"Tanmaay K, S G",apollofirst.xyz,True,aspmx.l.google.com,catch_all,,tanmaay@apollofirst.xyz; tanmaay.k@apollofirst.xyz,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+5,Bolna AI,"Maitreya Wagh, Prateek Sachan",bolna.ai,True,smtp.google.com,catch_all,,maitreya@bolna.ai; maitreya.wagh@bolna.ai,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+11,FrontPage,"Avijit Sharma, Apoorva Singh, Dinesh Reddy",front.page,True,aspmx.l.google.com,catch_all,,avijit@front.page; avijit.sharma@front.page,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+14,IMT Care,"Kunal Popat, Rachit Puri",imt.care,True,aspmx.l.google.com,catch_all,,kunal@imt.care; kunal.popat@imt.care,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+15,Infer,"Vaibhav Saxena, Suneel Matham, Urvin Soneta",infer.so,True,alt1.aspmx.l.google.com,catch_all,,vaibhav@infer.so; vaibhav.saxena@infer.so,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+16,InferEdge,"Aditya Mehta, Amal Dani, Omkar Ghaisas",inferedge.com,True,aspmx.l.google.com,catch_all,,aditya@inferedge.com; aditya.mehta@inferedge.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+18,Kalam Labs,"Ahmad Faraaz, Sashakt Tripathi, Harshit Awasthi",kalamlabs.in,True,smtp.google.com,catch_all,,ahmad@kalamlabs.in; ahmad.faraaz@kalamlabs.in,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+22,Material Depot,"Sarthak Agrawal, Manish Reddy Guduru",materialdepot.com,True,aspmx.l.google.com,catch_all,,sarthak@materialdepot.com; sarthak.agrawal@materialdepot.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+28,RocketSDR,"Keshav Chouksey, Ayush Pateria",rocketsdr.ai,True,smtp.google.com,catch_all,,keshav@rocketsdr.ai; keshav.chouksey@rocketsdr.ai,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+33,AccioJob,"Yashwardhan Burad, Harsh Sharma, Priyanshu Agarwal, Vishu Bansal",acciojob.com,True,aspmx.l.google.com,catch_all,,yashwardhan@acciojob.com; yashwardhan.burad@acciojob.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+40,OneFin,"Pratish Gandhi, Harshit Vaishnav, Abhash Anand",onefin.in,True,aspmx.l.google.com,catch_all,,pratish@onefin.in; pratish.gandhi@onefin.in,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+42,"Wifi Dabba, Inc.","Karam Lakshman, Shubhendu Sharma",dabba.com,True,ASPMX.L.GOOGLE.COM,catch_all,,karam@dabba.com; karam.lakshman@dabba.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+43,ZiffyHomes,"Sanchal Ranjan, Saurabh Kumar, Salil Agrawal",ziffyhomes.com,True,aspmx.l.google.com,catch_all,,sanchal@ziffyhomes.com; sanchal.ranjan@ziffyhomes.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+55,Bimaplan,Vikul Goyal,bimaplan.co,True,aspmx.l.google.com,catch_all,,vikul@bimaplan.co; vikul.goyal@bimaplan.co,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+57,Bueno Finance,"Sandeep Arora, Saurav Gandhi",buenofinanceinc.com,True,aspmx.l.google.com,catch_all,,sandeep@buenofinanceinc.com; sandeep.arora@buenofinanceinc.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+61,Cone,"Jahangir Mohammed, Bharath Kumar Reddy",getcone.io,True,aspmx.l.google.com,catch_all,,jahangir@getcone.io; jahangir.mohammed@getcone.io,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+62,Coupl,Kushagra Manglik,coupl.money,True,aspmx.l.google.com,catch_all,,kushagra@coupl.money; kushagra.manglik@coupl.money,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+63,Craze,"Kabir Nagral, Deepit Patil",craze.ai,True,,port25_blocked,,kabir@craze.ai; kabir.nagral@craze.ai,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+68,Flux Auto,"Pranav Manpuria, Abhishek Gupta",fluxauto.ai,True,aspmx.l.google.com,catch_all,,pranav@fluxauto.ai; pranav.manpuria@fluxauto.ai,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+75,Koshex,"Akash Agrawal, Komal Kumar Gupta",koshex.com,True,aspmx.l.google.com,catch_all,,akash@koshex.com; akash.agrawal@koshex.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+77,Maya Labs,"Sibesh Kar, Shubham Mishra",mayalabs.io,True,aspmx.l.google.com,catch_all,,sibesh@mayalabs.io; sibesh.kar@mayalabs.io,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+79,National Finance Olympiad,"Saurabh Kumar, Shubham Jain",nationalfinanceolympiad.com,True,smtp.google.com,catch_all,,saurabh@nationalfinanceolympiad.com; saurabh.kumar@nationalfinanceolympiad.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+80,Novatr,"Harkaran Singh, Salil Jain, Shashank Singh",novatr.com,True,aspmx.l.google.com,catch_all,,harkaran@novatr.com; harkaran.singh@novatr.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+82,Paasa,"Anish Garg, Manish Garg",paasa.com,True,smtp.google.com,catch_all,,anish@paasa.com; anish.garg@paasa.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+83,PayCrunch,"Anurag Jain, Vivek Jain",paycrunch.in,True,aspmx.l.google.com,catch_all,,anurag@paycrunch.in; anurag.jain@paycrunch.in,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+84,Peoplebox,"Alok Kumar, Abhinav Chugh",peoplebox.ai,True,aspmx.l.google.com,catch_all,,alok@peoplebox.ai; alok.kumar@peoplebox.ai,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+88,Redapto,"Gaurav Garg, Shivam Gupta",redapto.com,True,aspmx.l.google.com,catch_all,,gaurav@redapto.com; gaurav.garg@redapto.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+89,SalaryBook,"Apoorva Sharma, Poorva Dixit",salarybook.co.in,True,smtp.google.com,catch_all,,apoorva@salarybook.co.in; apoorva.sharma@salarybook.co.in,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+95,Spark Studio,"Ankit Kaul, Kaustubh Khade, Jyothika Sahajanandan",sparkstudio.co,True,aspmx.l.google.com,catch_all,,ankit@sparkstudio.co; ankit.kaul@sparkstudio.co,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+96,Stownest,"Sandeep Gupta, Anurag Gupta",stownest.com,True,aspmx.l.google.com,catch_all,,sandeep@stownest.com; sandeep.gupta@stownest.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+97,Swadesi Way,Aashish Jain,swadesiway.com,True,aspmx.l.google.com,catch_all,,aashish@swadesiway.com; aashish.jain@swadesiway.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+99,Tilt,"Anand Kumar, Gaurav Jain",tilt.bike,True,aspmx.l.google.com,catch_all,,anand@tilt.bike; anand.kumar@tilt.bike,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+101,DocsDocs Technologies,Siddharth Jain,docs-docs.com,True,aspmx.l.google.com,catch_all,,siddharth@docs-docs.com; siddharth.jain@docs-docs.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+108,1Balance,Amitabh Sinha,1balance.com,True,aspmx.l.google.com,catch_all,,amitabh@1balance.com; amitabh.sinha@1balance.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+113,Airmeet,"Lalit Mangal, Manoj Agarwal, Rohin Parkar",airmeet.com,True,aspmx.l.google.com,catch_all,,lalit@airmeet.com; lalit.mangal@airmeet.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+121,Appbrew,"Abhishek Jain, Ankit Jain",appbrew.tech,True,aspmx.l.google.com,catch_all,,abhishek@appbrew.tech; abhishek.jain@appbrew.tech,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+123,Aramya,"Saurabh Jain, Ankita Jain",aramya.in,True,aspmx.l.google.com,catch_all,,saurabh@aramya.in; saurabh.jain@aramya.in,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+124,Arivihan,"Ritesh Chaturvedi, Sonu Pradhan",arivihan.com,True,aspmx.l.google.com,catch_all,,ritesh@arivihan.com; ritesh.chaturvedi@arivihan.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+126,Atlas,"Kushal Agrawal, Sahil Agrawal",theatlas.ai,True,smtp.google.com,catch_all,,kushal@theatlas.ai; kushal.agrawal@theatlas.ai,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+127,August AI,"Anirudh Pai, Siddharth Menon",meetaugust.ai,True,smtp.google.com,catch_all,,anirudh@meetaugust.ai; anirudh.pai@meetaugust.ai,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+134,Biostate AI,"David Zhang, Ashwin Gopinath",biostate.ai,True,alt2.aspmx.l.google.com,catch_all,,david@biostate.ai; david.zhang@biostate.ai,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+140,Bridgetown Research,"Harshil Parekh, Ankur Jain",bridgetownresearch.com,True,smtp.google.com,catch_all,,harshil@bridgetownresearch.com; harshil.parekh@bridgetownresearch.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+141,Brik,"Gavin Chang, Novia Kusuma",brik.id,True,aspmx.l.google.com,catch_all,,gavin@brik.id; gavin.chang@brik.id,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+154,Elivaas,"Manik Gupta, Ritwik Khare",elivaas.com,True,aspmx.l.google.com,catch_all,,manik@elivaas.com; manik.gupta@elivaas.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+167,Lobb,"Vimal Nadarajan, Jayaprakash Patra",lobb.in,True,aspmx.l.google.com,catch_all,,vimal@lobb.in; vimal.nadarajan@lobb.in,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+169,Lumio,"Raghu Reddy, Kailash Nathan",circuithouse.tech,True,aspmx.l.google.com,catch_all,,raghu@circuithouse.tech; raghu.reddy@circuithouse.tech,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+174,Postman,"Abhinav Asthana, Ankit Sobti, Abhijit Kane",postman.com,True,aspmx.l.google.com,catch_all,,abhinav@postman.com; abhinav.asthana@postman.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+178,Smallest,"Sudarshan Kamath, Akshat Mandloi",smallest.ai,True,smtp.google.com,port25_blocked,,sudarshan@smallest.ai; sudarshan.kamath@smallest.ai,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+190,Aayatan Veda,Rohit Khandelwal (Vastu consultant),aayatanveda.com,True,ASPMX.L.GOOGLE.com,catch_all,,rohit@aayatanveda.com; rohit.khandelwal@aayatanveda.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+193,AchieversIT,Pagadala Murali,achieversit.com,True,aspmx.l.google.com,catch_all,,pagadala@achieversit.com; pagadala.murali@achieversit.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+195,Actuate,"Sonny Tai, Benjy Boxer",actuate.com,True,mxa-00102601.gslb.pphosted.com,inconclusive,,sonny@actuate.com; sonny.tai@actuate.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+197,Adani Energy Solutions,Gautam Adani,adanienergysolutions.com,True,ASPMX.L.GOOGLE.com,catch_all,,gautam@adanienergysolutions.com; gautam.adani@adanienergysolutions.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+207,AirKit,"Stephen Ehikian, Adam Evans",airkit.com,True,,port25_blocked,,stephen@airkit.com; stephen.ehikian@airkit.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+210,Akridata,"Vijay Krishnan, Atul Batra",akridata.com,True,aspmx.l.google.com,catch_all,,vijay@akridata.com; vijay.krishnan@akridata.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+212,Aleson Foods Private Limited,Alefiya Readymade,alesons.com,True,smtp.secureserver.net,port25_blocked,,alefiya@alesons.com; alefiya.readymade@alesons.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+215,Allorasoft Private Limited,Vinod Shukla,allorasoft.com,True,smtp.secureserver.net,port25_blocked,,vinod@allorasoft.com; vinod.shukla@allorasoft.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+216,Alpha Technologies,Phil Davis,alpha.com,True,mxb-004e2d01.gslb.pphosted.com,catch_all,,phil@alpha.com; phil.davis@alpha.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+217,Alteonenergy,Rahul Jain,alteonenergy.co,True,smtp.google.com,catch_all,,rahul@alteonenergy.co; rahul.jain@alteonenergy.co,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+218,Altinity,"Alexander Zaitsev, Robert Hodges",altinity.com,True,aspmx.l.google.com,catch_all,,alexander@altinity.com; alexander.zaitsev@altinity.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+229,AR Music Studios,Jaan Nissar Lone,armsrecordlabel.com,True,mx1.hostinger.com,port25_blocked,,jaan@armsrecordlabel.com; jaan.lone@armsrecordlabel.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+231,Arda,"Alexey Komissarouk, Dan P.",arda.ai,True,smtp.google.com,catch_all,,alexey@arda.ai; alexey.komissarouk@arda.ai,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+233,Arista,"Andy Bechtolsheim, David Cheriton, Kenneth Duda",arista.com,True,aspmx.l.google.com,catch_all,,andy@arista.com; andy.bechtolsheim@arista.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+235,Arrakis,Rohan Verma,arrakistechnologies.ai,True,aspmx.l.google.com,catch_all,,rohan@arrakistechnologies.ai; rohan.verma@arrakistechnologies.ai,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+236,ARVYAM,Kumar Divyanshu,arvyam.com,True,aspmx.l.google.com,catch_all,,kumar@arvyam.com; kumar.divyanshu@arvyam.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+237,Ascend,"Sean Knapp, Joe Syed",ascend.io,True,aspmx.l.google.com,catch_all,,sean@ascend.io; sean.knapp@ascend.io,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+239,Ashara Jewels,Priyanka Ghosh,asharajewels.com,True,smtp.secureserver.net,port25_blocked,,priyanka@asharajewels.com; priyanka.ghosh@asharajewels.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed
+240,Asperaindustries,Saurabh Sharma,asperaindustries.com,True,smtp.google.com,catch_all,,saurabh@asperaindustries.com; saurabh.sharma@asperaindustries.com,medium_mx_valid_pattern,Tier_2B_Pattern_CatchAllOrUnprobed

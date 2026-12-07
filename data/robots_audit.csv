@@ -1,0 +1,403 @@
+﻿url,host,robots_url,robots_status,robots_decision,terms_reviewed,allowed,http_status,reason,checked_at
+https://adalat.ai/,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:36.252686+00:00
+https://adalat.ai/about,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:36.707066+00:00
+https://adalat.ai/about,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:15:36.788037+00:00
+https://www.adalat.ai/about,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:36.854897+00:00
+https://www.adalat.ai/about,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:15:36.923441+00:00
+https://adalat.ai/about-us,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:36.924441+00:00
+https://adalat.ai/about-us,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:15:39.857006+00:00
+https://www.adalat.ai/about-us,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:39.858006+00:00
+https://www.adalat.ai/about-us,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:15:40.123419+00:00
+https://adalat.ai/team,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:40.158812+00:00
+https://adalat.ai/team,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:15:42.933168+00:00
+https://www.adalat.ai/team,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:42.933168+00:00
+https://www.adalat.ai/team,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:15:43.188281+00:00
+https://adalat.ai/our-team,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:43.189354+00:00
+https://adalat.ai/our-team,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:15:45.999438+00:00
+https://www.adalat.ai/our-team,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:45.999438+00:00
+https://www.adalat.ai/our-team,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:15:46.271851+00:00
+https://adalat.ai/founders,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:46.271851+00:00
+https://adalat.ai/founders,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:15:49.073573+00:00
+https://www.adalat.ai/founders,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:49.073573+00:00
+https://www.adalat.ai/founders,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:15:49.352951+00:00
+https://adalat.ai/leadership,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:49.352951+00:00
+https://adalat.ai/leadership,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:15:52.143913+00:00
+https://www.adalat.ai/leadership,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:52.143913+00:00
+https://www.adalat.ai/leadership,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:15:52.435126+00:00
+https://adalat.ai/contact,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:52.436129+00:00
+https://adalat.ai/contact,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:15:55.243768+00:00
+https://www.adalat.ai/contact,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:55.243768+00:00
+https://www.adalat.ai/contact,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:15:55.524213+00:00
+https://adalat.ai/contact-us,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:55.525211+00:00
+https://adalat.ai/contact-us,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:15:58.315351+00:00
+https://www.adalat.ai/contact-us,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:58.315351+00:00
+https://www.adalat.ai/contact-us,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:15:58.588868+00:00
+https://adalat.ai/careers,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:15:58.588868+00:00
+https://adalat.ai/careers,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:16:01.393143+00:00
+https://www.adalat.ai/careers,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:01.393143+00:00
+https://www.adalat.ai/careers,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:16:01.818145+00:00
+https://adalat.ai/privacy,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:01.844644+00:00
+https://adalat.ai/privacy,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:16:04.463175+00:00
+https://www.adalat.ai/privacy,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:04.463175+00:00
+https://www.adalat.ai/privacy,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:04.912699+00:00
+https://adalat.ai/privacy-policy,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:04.912699+00:00
+https://adalat.ai/privacy-policy,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:16:07.545492+00:00
+https://www.adalat.ai/privacy-policy,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:07.545492+00:00
+https://www.adalat.ai/privacy-policy,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:08.001018+00:00
+https://adalat.ai/terms,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:08.001018+00:00
+https://adalat.ai/terms,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:16:10.635315+00:00
+https://www.adalat.ai/terms,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:10.635315+00:00
+https://www.adalat.ai/terms,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:11.083479+00:00
+https://adalat.ai/.well-known/security.txt,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:11.083479+00:00
+https://adalat.ai/.well-known/security.txt,adalat.ai,https://adalat.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:16:13.716523+00:00
+https://www.adalat.ai/.well-known/security.txt,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:13.716523+00:00
+https://www.adalat.ai/.well-known/security.txt,www.adalat.ai,https://www.adalat.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:14.239375+00:00
+https://algotest.in/,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:27.356350+00:00
+https://algotest.in/,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:16:27.649703+00:00
+https://algotest.in/about,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:27.658701+00:00
+https://algotest.in/about,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:30.767997+00:00
+https://algotest.in/about-us,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:30.767997+00:00
+https://algotest.in/about-us,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:33.879193+00:00
+https://algotest.in/team,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:33.879193+00:00
+https://algotest.in/team,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:36.968537+00:00
+https://algotest.in/our-team,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:36.968537+00:00
+https://algotest.in/our-team,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:40.114563+00:00
+https://algotest.in/founders,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:40.115563+00:00
+https://algotest.in/founders,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:43.215092+00:00
+https://algotest.in/leadership,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:43.215092+00:00
+https://algotest.in/leadership,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:46.316190+00:00
+https://algotest.in/contact,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:46.316190+00:00
+https://algotest.in/contact,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:49.411103+00:00
+https://algotest.in/contact-us,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:49.411103+00:00
+https://algotest.in/contact-us,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:52.505359+00:00
+https://algotest.in/careers,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:52.505359+00:00
+https://algotest.in/careers,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:55.599256+00:00
+https://algotest.in/privacy,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:55.599256+00:00
+https://algotest.in/privacy,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:16:58.750179+00:00
+https://algotest.in/privacy-policy,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:16:58.751180+00:00
+https://algotest.in/privacy-policy,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:17:01.885843+00:00
+https://algotest.in/terms,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:17:01.885843+00:00
+https://algotest.in/terms,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:17:05.022024+00:00
+https://algotest.in/.well-known/security.txt,algotest.in,https://algotest.in/robots.txt,200,rules_loaded,no,no,,robots.txt rules parsed,2026-12-06T13:17:05.022024+00:00
+https://apollofirst.xyz/,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:07.562628+00:00
+https://apollofirst.xyz/,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:07.850857+00:00
+https://www.apollofirst.xyz/,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:08.047407+00:00
+https://www.apollofirst.xyz/,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,200,HTTP 200,2026-12-06T13:17:08.278647+00:00
+https://apollofirst.xyz/about,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:08.280650+00:00
+https://apollofirst.xyz/about,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:11.125420+00:00
+https://www.apollofirst.xyz/about,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:11.125420+00:00
+https://www.apollofirst.xyz/about,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:11.881926+00:00
+https://apollofirst.xyz/about-us,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:11.881926+00:00
+https://apollofirst.xyz/about-us,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:14.401124+00:00
+https://www.apollofirst.xyz/about-us,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:14.401124+00:00
+https://www.apollofirst.xyz/about-us,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:15.492946+00:00
+https://apollofirst.xyz/team,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:15.492946+00:00
+https://apollofirst.xyz/team,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:17.689815+00:00
+https://www.apollofirst.xyz/team,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:17.690817+00:00
+https://www.apollofirst.xyz/team,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:19.226641+00:00
+https://apollofirst.xyz/our-team,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:19.226641+00:00
+https://apollofirst.xyz/our-team,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:20.993445+00:00
+https://www.apollofirst.xyz/our-team,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:20.993445+00:00
+https://www.apollofirst.xyz/our-team,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:23.346095+00:00
+https://apollofirst.xyz/founders,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:23.346095+00:00
+https://apollofirst.xyz/founders,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:24.272828+00:00
+https://www.apollofirst.xyz/founders,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:24.272828+00:00
+https://www.apollofirst.xyz/founders,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:26.955942+00:00
+https://apollofirst.xyz/leadership,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:26.955942+00:00
+https://apollofirst.xyz/leadership,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:27.647426+00:00
+https://www.apollofirst.xyz/leadership,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:27.647426+00:00
+https://www.apollofirst.xyz/leadership,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:30.937402+00:00
+https://apollofirst.xyz/contact,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:30.937402+00:00
+https://apollofirst.xyz/contact,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:31.244569+00:00
+https://www.apollofirst.xyz/contact,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:31.244569+00:00
+https://www.apollofirst.xyz/contact,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:34.558372+00:00
+https://apollofirst.xyz/contact-us,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:34.558372+00:00
+https://apollofirst.xyz/contact-us,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:34.882818+00:00
+https://www.apollofirst.xyz/contact-us,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:34.882818+00:00
+https://www.apollofirst.xyz/contact-us,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:38.164412+00:00
+https://apollofirst.xyz/careers,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:38.164412+00:00
+https://apollofirst.xyz/careers,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:38.663817+00:00
+https://www.apollofirst.xyz/careers,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:38.663817+00:00
+https://www.apollofirst.xyz/careers,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,200,HTTP 200,2026-12-06T13:17:41.399616+00:00
+https://apollofirst.xyz/privacy,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:41.403019+00:00
+https://apollofirst.xyz/privacy,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:41.983191+00:00
+https://www.apollofirst.xyz/privacy,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:41.983191+00:00
+https://www.apollofirst.xyz/privacy,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:45.017329+00:00
+https://apollofirst.xyz/privacy-policy,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:45.017329+00:00
+https://apollofirst.xyz/privacy-policy,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:45.337570+00:00
+https://www.apollofirst.xyz/privacy-policy,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:45.337570+00:00
+https://www.apollofirst.xyz/privacy-policy,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:48.705691+00:00
+https://apollofirst.xyz/terms,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:48.705691+00:00
+https://apollofirst.xyz/terms,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:49.018122+00:00
+https://www.apollofirst.xyz/terms,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:49.018122+00:00
+https://www.apollofirst.xyz/terms,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:52.378870+00:00
+https://apollofirst.xyz/.well-known/security.txt,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:52.378870+00:00
+https://apollofirst.xyz/.well-known/security.txt,apollofirst.xyz,https://apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,301,redirect response,2026-12-06T13:17:52.727305+00:00
+https://www.apollofirst.xyz/.well-known/security.txt,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,,robots rule permits URL,2026-12-06T13:17:52.727305+00:00
+https://www.apollofirst.xyz/.well-known/security.txt,www.apollofirst.xyz,https://www.apollofirst.xyz/robots.txt,404,not_found_allow_by_robots,no,yes,404,HTTP 404,2026-12-06T13:17:55.948187+00:00
+https://betterhalf.ai/,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:17:57.977618+00:00
+https://betterhalf.ai/,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:17:58.087858+00:00
+https://www.betterhalf.ai/,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:17:58.639388+00:00
+https://www.betterhalf.ai/,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,307,redirect response,2026-12-06T13:17:58.797644+00:00
+https://play.google.com/store/search?q=betterhalf&c=apps&hl=en_IN,play.google.com,https://play.google.com/robots.txt,200,rules_loaded,no,no,,robots.txt rules parsed,2026-12-06T13:17:59.738597+00:00
+https://betterhalf.ai/about,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:17:59.739602+00:00
+https://betterhalf.ai/about,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:01.205213+00:00
+https://www.betterhalf.ai/about,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:01.205213+00:00
+https://www.betterhalf.ai/about,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:01.922908+00:00
+https://betterhalf.ai/about-us,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:01.924250+00:00
+https://betterhalf.ai/about-us,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:04.378768+00:00
+https://www.betterhalf.ai/about-us,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:04.378768+00:00
+https://www.betterhalf.ai/about-us,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:05.045093+00:00
+https://betterhalf.ai/team,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:05.045093+00:00
+https://betterhalf.ai/team,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:07.484792+00:00
+https://www.betterhalf.ai/team,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:07.484792+00:00
+https://www.betterhalf.ai/team,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:08.217048+00:00
+https://betterhalf.ai/our-team,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:08.218046+00:00
+https://betterhalf.ai/our-team,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:10.636343+00:00
+https://www.betterhalf.ai/our-team,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:10.636343+00:00
+https://www.betterhalf.ai/our-team,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:11.369334+00:00
+https://betterhalf.ai/founders,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:11.370334+00:00
+https://betterhalf.ai/founders,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:13.761968+00:00
+https://www.betterhalf.ai/founders,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:13.761968+00:00
+https://www.betterhalf.ai/founders,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:14.487943+00:00
+https://betterhalf.ai/leadership,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:14.487943+00:00
+https://betterhalf.ai/leadership,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:16.872347+00:00
+https://www.betterhalf.ai/leadership,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:16.872347+00:00
+https://www.betterhalf.ai/leadership,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:17.702707+00:00
+https://betterhalf.ai/contact,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:17.702707+00:00
+https://betterhalf.ai/contact,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:20.005244+00:00
+https://www.betterhalf.ai/contact,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:20.006244+00:00
+https://www.betterhalf.ai/contact,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:20.869137+00:00
+https://betterhalf.ai/contact-us,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:20.869137+00:00
+https://betterhalf.ai/contact-us,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:23.116132+00:00
+https://www.betterhalf.ai/contact-us,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:23.116132+00:00
+https://www.betterhalf.ai/contact-us,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:24.063653+00:00
+https://betterhalf.ai/careers,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:24.063653+00:00
+https://betterhalf.ai/careers,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:26.225635+00:00
+https://www.betterhalf.ai/careers,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:26.225635+00:00
+https://www.betterhalf.ai/careers,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:27.218908+00:00
+https://betterhalf.ai/privacy,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:27.218908+00:00
+https://betterhalf.ai/privacy,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:29.314271+00:00
+https://www.betterhalf.ai/privacy,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:29.314271+00:00
+https://www.betterhalf.ai/privacy,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:30.378834+00:00
+https://betterhalf.ai/privacy-policy,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,no,,robots.txt rules parsed,2026-12-06T13:18:30.378834+00:00
+https://betterhalf.ai/terms,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:30.378834+00:00
+https://betterhalf.ai/terms,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:32.414023+00:00
+https://www.betterhalf.ai/terms,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:32.414023+00:00
+https://www.betterhalf.ai/terms,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:33.516549+00:00
+https://betterhalf.ai/.well-known/security.txt,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:33.516549+00:00
+https://betterhalf.ai/.well-known/security.txt,betterhalf.ai,https://betterhalf.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:18:35.513026+00:00
+https://www.betterhalf.ai/.well-known/security.txt,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:35.513026+00:00
+https://www.betterhalf.ai/.well-known/security.txt,www.betterhalf.ai,https://www.betterhalf.ai/robots.txt,200,rules_loaded,no,yes,410,HTTP 410,2026-12-06T13:18:36.649198+00:00
+https://bolna.ai/,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:38.220756+00:00
+https://bolna.ai/,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:18:38.325235+00:00
+https://www.bolna.ai/,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:38.426198+00:00
+https://www.bolna.ai/,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:18:38.684069+00:00
+https://bolna.ai/about,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:38.744335+00:00
+https://bolna.ai/about,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:18:41.420229+00:00
+https://www.bolna.ai/about,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:41.420229+00:00
+https://www.bolna.ai/about,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:18:41.847383+00:00
+https://bolna.ai/about-us,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:41.847383+00:00
+https://bolna.ai/about-us,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:18:44.539154+00:00
+https://www.bolna.ai/about-us,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:44.539154+00:00
+https://www.bolna.ai/about-us,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:18:45.008338+00:00
+https://bolna.ai/team,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:45.008338+00:00
+https://bolna.ai/team,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:18:47.656768+00:00
+https://www.bolna.ai/team,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:47.656768+00:00
+https://www.bolna.ai/team,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:18:48.100592+00:00
+https://bolna.ai/our-team,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:48.102056+00:00
+https://bolna.ai/our-team,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:18:50.778118+00:00
+https://www.bolna.ai/our-team,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:50.778118+00:00
+https://www.bolna.ai/our-team,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:18:51.331455+00:00
+https://bolna.ai/founders,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:51.331455+00:00
+https://bolna.ai/founders,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:18:53.891326+00:00
+https://www.bolna.ai/founders,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:53.891326+00:00
+https://www.bolna.ai/founders,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:18:54.443166+00:00
+https://bolna.ai/leadership,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:54.444193+00:00
+https://bolna.ai/leadership,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:18:57.002447+00:00
+https://www.bolna.ai/leadership,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:57.002447+00:00
+https://www.bolna.ai/leadership,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:18:57.594495+00:00
+https://bolna.ai/contact,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:18:57.595497+00:00
+https://bolna.ai/contact,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:00.114695+00:00
+https://www.bolna.ai/contact,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:00.114695+00:00
+https://www.bolna.ai/contact,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:01.022201+00:00
+https://bolna.ai/contact-us,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:01.022201+00:00
+https://bolna.ai/contact-us,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:03.201017+00:00
+https://www.bolna.ai/contact-us,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:03.201017+00:00
+https://www.bolna.ai/contact-us,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:19:04.200684+00:00
+https://bolna.ai/careers,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:04.233442+00:00
+https://bolna.ai/careers,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:06.296736+00:00
+https://www.bolna.ai/careers,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:06.296736+00:00
+https://www.bolna.ai/careers,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:07.298227+00:00
+https://jobs.ashbyhq.com/bolna,jobs.ashbyhq.com,https://jobs.ashbyhq.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:08.234685+00:00
+https://jobs.ashbyhq.com/bolna,jobs.ashbyhq.com,https://jobs.ashbyhq.com/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:19:08.680862+00:00
+https://bolna.ai/privacy,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:08.684861+00:00
+https://bolna.ai/privacy,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:09.381814+00:00
+https://www.bolna.ai/privacy,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:09.381814+00:00
+https://www.bolna.ai/privacy,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:19:10.387948+00:00
+https://www.bolna.ai/privacy-policy,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:10.387948+00:00
+https://www.bolna.ai/privacy-policy,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:19:13.552713+00:00
+https://bolna.ai/privacy-policy,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:13.575718+00:00
+https://bolna.ai/privacy-policy,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:13.670820+00:00
+https://www.bolna.ai/privacy-policy,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:13.670820+00:00
+https://www.bolna.ai/privacy-policy,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:19:16.762506+00:00
+https://bolna.ai/terms,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:16.786770+00:00
+https://bolna.ai/terms,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:16.874134+00:00
+https://www.bolna.ai/terms,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:16.874134+00:00
+https://www.bolna.ai/terms,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:19.913810+00:00
+https://bolna.ai/.well-known/security.txt,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:19.913810+00:00
+https://bolna.ai/.well-known/security.txt,bolna.ai,https://bolna.ai/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:20.014093+00:00
+https://www.bolna.ai/.well-known/security.txt,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:20.014093+00:00
+https://www.bolna.ai/.well-known/security.txt,www.bolna.ai,https://www.bolna.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:23.012242+00:00
+https://businessonbot.com/,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:25.208839+00:00
+https://businessonbot.com/,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:25.774703+00:00
+https://www.businessonbot.com/,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:25.866715+00:00
+https://www.businessonbot.com/,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:19:25.976257+00:00
+https://businessonbot.com/about,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:25.979254+00:00
+https://businessonbot.com/about,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:29.238678+00:00
+https://www.businessonbot.com/about,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:29.238678+00:00
+https://www.businessonbot.com/about,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:29.827561+00:00
+https://businessonbot.com/about-us,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:29.827561+00:00
+https://businessonbot.com/about-us,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:32.701405+00:00
+https://www.businessonbot.com/about-us,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:32.701405+00:00
+https://www.businessonbot.com/about-us,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:33.342245+00:00
+https://businessonbot.com/team,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:33.342245+00:00
+https://businessonbot.com/team,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:36.179417+00:00
+https://www.businessonbot.com/team,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:36.179417+00:00
+https://www.businessonbot.com/team,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:36.887023+00:00
+https://businessonbot.com/our-team,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:36.887023+00:00
+https://businessonbot.com/our-team,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:39.741543+00:00
+https://www.businessonbot.com/our-team,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:39.741543+00:00
+https://www.businessonbot.com/our-team,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:40.433116+00:00
+https://businessonbot.com/founders,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:40.433116+00:00
+https://businessonbot.com/founders,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:43.224790+00:00
+https://www.businessonbot.com/founders,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:43.224790+00:00
+https://www.businessonbot.com/founders,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:44.073315+00:00
+https://businessonbot.com/leadership,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:44.073315+00:00
+https://businessonbot.com/leadership,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:47.051775+00:00
+https://www.businessonbot.com/leadership,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:47.051775+00:00
+https://www.businessonbot.com/leadership,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:47.634812+00:00
+https://businessonbot.com/contact,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:47.634812+00:00
+https://businessonbot.com/contact,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:50.562762+00:00
+https://www.businessonbot.com/contact,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:50.562762+00:00
+https://www.businessonbot.com/contact,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:51.148264+00:00
+https://businessonbot.com/contact-us,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:51.148264+00:00
+https://businessonbot.com/contact-us,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:54.210643+00:00
+https://www.businessonbot.com/contact-us,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:54.210643+00:00
+https://www.businessonbot.com/contact-us,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:54.753949+00:00
+https://businessonbot.com/careers,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:54.754950+00:00
+https://businessonbot.com/careers,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:19:57.667757+00:00
+https://www.businessonbot.com/careers,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:57.667757+00:00
+https://www.businessonbot.com/careers,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:19:57.930176+00:00
+https://businessonbot.com/privacy,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:19:57.931183+00:00
+https://businessonbot.com/privacy,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:20:01.189680+00:00
+https://www.businessonbot.com/privacy,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:01.189680+00:00
+https://www.businessonbot.com/privacy,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:20:01.671301+00:00
+https://businessonbot.com/privacy-policy,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:01.671301+00:00
+https://businessonbot.com/privacy-policy,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:20:04.779714+00:00
+https://www.businessonbot.com/privacy-policy,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:04.780713+00:00
+https://www.businessonbot.com/privacy-policy,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:20:04.868339+00:00
+https://businessonbot.com/terms,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:04.872824+00:00
+https://businessonbot.com/terms,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,301,redirect response,2026-12-06T13:20:08.274018+00:00
+https://www.businessonbot.com/terms,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:08.274018+00:00
+https://www.businessonbot.com/terms,www.businessonbot.com,https://www.businessonbot.com/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:20:08.511196+00:00
+https://businessonbot.com/.well-known/security.txt,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:08.516196+00:00
+https://businessonbot.com/.well-known/security.txt,businessonbot.com,https://businessonbot.com/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:20:12.141756+00:00
+https://cardboard.ai/,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:14.000545+00:00
+https://cardboard.ai/,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:14.121739+00:00
+https://www.cardboard.ai/,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:14.238148+00:00
+https://www.cardboard.ai/,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:20:14.446192+00:00
+https://cardboard.ai/about,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:14.465260+00:00
+https://cardboard.ai/about,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:17.228170+00:00
+https://www.cardboard.ai/about,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:17.228170+00:00
+https://www.cardboard.ai/about,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:20:17.984986+00:00
+https://cardboard.ai/about-us,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:17.984986+00:00
+https://cardboard.ai/about-us,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:20.443445+00:00
+https://www.cardboard.ai/about-us,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:20.443445+00:00
+https://www.cardboard.ai/about-us,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:20:21.099904+00:00
+https://cardboard.ai/team,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:21.099904+00:00
+https://cardboard.ai/team,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:23.714907+00:00
+https://www.cardboard.ai/team,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:23.714907+00:00
+https://www.cardboard.ai/team,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:20:24.237477+00:00
+https://cardboard.ai/our-team,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:24.238475+00:00
+https://cardboard.ai/our-team,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:26.900454+00:00
+https://www.cardboard.ai/our-team,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:26.900454+00:00
+https://www.cardboard.ai/our-team,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:20:28.835157+00:00
+https://cardboard.ai/founders,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:28.836155+00:00
+https://cardboard.ai/founders,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:33.115644+00:00
+https://www.cardboard.ai/founders,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:33.115644+00:00
+https://www.cardboard.ai/founders,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:20:35.314159+00:00
+https://cardboard.ai/leadership,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:35.314159+00:00
+https://cardboard.ai/leadership,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:37.339032+00:00
+https://www.cardboard.ai/leadership,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:37.340029+00:00
+https://www.cardboard.ai/leadership,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:20:39.150634+00:00
+https://cardboard.ai/contact,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:39.150634+00:00
+https://cardboard.ai/contact,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:41.736505+00:00
+https://www.cardboard.ai/contact,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:41.736505+00:00
+https://www.cardboard.ai/contact,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:20:42.349172+00:00
+https://cardboard.ai/contact-us,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:42.350168+00:00
+https://cardboard.ai/contact-us,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:45.984324+00:00
+https://www.cardboard.ai/contact-us,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:45.984324+00:00
+https://www.cardboard.ai/contact-us,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:20:46.494225+00:00
+https://cardboard.ai/careers,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:46.495775+00:00
+https://cardboard.ai/careers,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:49.076298+00:00
+https://www.cardboard.ai/careers,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:49.077285+00:00
+https://www.cardboard.ai/careers,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:20:49.588900+00:00
+https://cardboard.ai/privacy,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:49.598413+00:00
+https://cardboard.ai/privacy,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:52.160387+00:00
+https://www.cardboard.ai/privacy,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:52.160387+00:00
+https://www.cardboard.ai/privacy,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:20:52.735185+00:00
+https://cardboard.ai/privacy-policy,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:52.766386+00:00
+https://cardboard.ai/privacy-policy,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:55.239391+00:00
+https://www.cardboard.ai/privacy-policy,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:55.239391+00:00
+https://www.cardboard.ai/privacy-policy,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,404,HTTP 404,2026-12-06T13:20:55.819951+00:00
+https://cardboard.ai/terms,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:55.820952+00:00
+https://cardboard.ai/terms,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:20:58.309162+00:00
+https://www.cardboard.ai/terms,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:58.309162+00:00
+https://www.cardboard.ai/terms,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:20:58.977148+00:00
+https://cardboard.ai/.well-known/security.txt,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:20:59.024171+00:00
+https://cardboard.ai/.well-known/security.txt,cardboard.ai,https://cardboard.ai/robots.txt,200,rules_loaded,no,yes,308,redirect response,2026-12-06T13:21:01.629638+00:00
+https://www.cardboard.ai/.well-known/security.txt,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,,robots rule permits URL,2026-12-06T13:21:01.629638+00:00
+https://www.cardboard.ai/.well-known/security.txt,www.cardboard.ai,https://www.cardboard.ai/robots.txt,200,rules_loaded,no,yes,200,HTTP 200,2026-12-06T13:21:02.141545+00:00
+https://clinikally.com/,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.795651+00:00
+https://clinikally.com/about,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.795651+00:00
+https://clinikally.com/about-us,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.795651+00:00
+https://clinikally.com/team,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.795651+00:00
+https://clinikally.com/our-team,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.796651+00:00
+https://clinikally.com/founders,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.796651+00:00
+https://clinikally.com/leadership,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.796651+00:00
+https://clinikally.com/contact,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.796651+00:00
+https://clinikally.com/contact-us,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.796651+00:00
+https://clinikally.com/careers,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.796651+00:00
+https://clinikally.com/privacy,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.796651+00:00
+https://clinikally.com/privacy-policy,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.796651+00:00
+https://clinikally.com/terms,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.796651+00:00
+https://clinikally.com/.well-known/security.txt,clinikally.com,https://clinikally.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ReadTimeout,2026-12-06T13:21:13.797648+00:00
+https://codingal.com/,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.940241+00:00
+https://codingal.com/about,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.940241+00:00
+https://codingal.com/about-us,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.940241+00:00
+https://codingal.com/team,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.940241+00:00
+https://codingal.com/our-team,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.940241+00:00
+https://codingal.com/founders,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.941240+00:00
+https://codingal.com/leadership,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.941240+00:00
+https://codingal.com/contact,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.941240+00:00
+https://codingal.com/contact-us,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.941240+00:00
+https://codingal.com/careers,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.941240+00:00
+https://codingal.com/privacy,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.941240+00:00
+https://codingal.com/privacy-policy,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.941240+00:00
+https://codingal.com/terms,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.941240+00:00
+https://codingal.com/.well-known/security.txt,codingal.com,https://codingal.com/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:24.941240+00:00
+https://coulomb.ai/,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.067280+00:00
+https://coulomb.ai/about,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.067280+00:00
+https://coulomb.ai/about-us,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.067280+00:00
+https://coulomb.ai/team,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.067280+00:00
+https://coulomb.ai/our-team,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.067280+00:00
+https://coulomb.ai/founders,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.068275+00:00
+https://coulomb.ai/leadership,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.068275+00:00
+https://coulomb.ai/contact,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.068275+00:00
+https://coulomb.ai/contact-us,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.068275+00:00
+https://coulomb.ai/careers,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.068275+00:00
+https://coulomb.ai/privacy,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.068275+00:00
+https://coulomb.ai/privacy-policy,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.068275+00:00
+https://coulomb.ai/terms,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.068275+00:00
+https://coulomb.ai/.well-known/security.txt,coulomb.ai,https://coulomb.ai/robots.txt,unreachable,deny,no,no,,robots.txt request failed: ConnectionError,2026-12-06T13:21:36.068275+00:00
