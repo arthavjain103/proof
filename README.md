@@ -762,32 +762,6 @@ Response:
 - Two languages used (Python + React); some friction in deployment
 - LinkedIn integration deliberately omitted (violates their User Agreement)
 
-### Future Enhancements
-
-**Phase 2: Enhanced Matching**
-
-- Integrate semantic search with embeddings
-- Cross-encoder reranking for top candidates
-- Hybrid search combining keyword + semantic
-
-**Phase 3: Production Ready**
-
-- PostgreSQL backend (replace JSON files)
-- User authentication and accounts
-- Real SMTP or full GoMailer integration
-- Rate limiting and usage dashboard
-- Webhook support for bounce/reply events
-
-**Phase 4: Advanced Features**
-
-- Warm introductions (show mutual connections)
-- Hiring alert system (notify when company starts hiring)
-- Reply handling (read replies, suggest follow-ups)
-- A/B testing for email templates
-- Analytics dashboard
-
----
-
 ## Glossary
 
 - **Confidence Label**: Email verification level (Verified / Likely / Guess)
