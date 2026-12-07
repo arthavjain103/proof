@@ -1,4 +1,4 @@
-# 📧 Proofr - Smart Cold Outreach for Indian Startups
+# Proofr - Smart Cold Outreach for Indian Startups
 
 <div align="center">
 
@@ -15,27 +15,29 @@
 
 ---
 
-## 🎯 Overview
+## Overview
 
 Proofr is a cold email outreach platform designed specifically for the Indian startup ecosystem. It helps job seekers, entrepreneurs, and professionals connect with founders at 250+ verified Indian startups through personalized, researched, and respectful outreach.
 
 ### Key Principles
 
-- ✅ **Verified Data**: 500+ founder emails with confidence labels
-- ✅ **Transparent AI**: Every fact cited with source
-- ✅ **Respectful Outreach**: Limited volume, manual review required
-- ✅ **Test-Safe**: Demo mode prevents accidental real emails
+- Verified Data: 500+ founder emails with confidence labels
+- Transparent AI: Every fact cited with source
+- Respectful Outreach: Limited volume, manual review required
+- Test-Safe: Demo mode prevents accidental real emails
 
 ---
 
-## ✨ Features
+## Features
 
-### 🎓 Smart Profile Extraction
+### Smart Profile Extraction
+
 - Upload PDF resume
 - Automatic extraction of skills, education, and experience
 - Support for Indian universities (IIT, NIT, BITS, etc.)
 
-### 🎯 AI-Powered Matching
+### AI-Powered Matching
+
 - Hybrid matching algorithm combining:
   - **Keyword Search** (BM25)
   - **Semantic Search** (Sentence embeddings)
@@ -48,7 +50,8 @@ Proofr is a cold email outreach platform designed specifically for the Indian st
   - Recency bonus (0-5 points)
   - Semantic similarity (0-10 points)
 
-### 📧 Personalized Email Generation
+### Personalized Email Generation
+
 - 3 template types:
   - **Skill Match**: Shared technical background
   - **Education Match**: Same university/college
@@ -56,20 +59,22 @@ Proofr is a cold email outreach platform designed specifically for the Indian st
 - Fact attribution with sources
 - Manual review and editing
 
-### 📊 Outreach Tracking
+### Outreach Tracking
+
 - Status monitoring (sent, replied, bounced)
 - Full email history
 - Response tracking
 
-### 🔒 Safety Features
-- **Test Mode**: Emails logged, not sent
-- **Confidence Labels**: Verified / Likely / Guess
-- **Volume Limits**: 250 drafts/week max
-- **Manual Review**: Required before sending
+### Safety Features
+
+- Test Mode: Emails logged, not sent
+- Confidence Labels: Verified / Likely / Guess
+- Volume Limits: 250 drafts/week max
+- Manual Review: Required before sending
 
 ---
 
-## 🏗 Architecture
+## Architecture
 
 ### System Overview
 
@@ -105,6 +110,7 @@ Proofr is a cold email outreach platform designed specifically for the Indian st
 ### Component Breakdown
 
 #### Frontend (React + Vite)
+
 ```
 gofro/
 ├── src/
@@ -125,6 +131,7 @@ gofro/
 ```
 
 #### Backend (Flask)
+
 ```
 backend/
 ├── app.py                  # Main Flask application
@@ -141,6 +148,7 @@ backend/
 ```
 
 #### Data Processing Pipeline
+
 ```
 data/
 ├── companies.csv                    # Raw startup data
@@ -150,6 +158,7 @@ data/
 ```
 
 #### Scripts
+
 ```
 root/
 ├── scrap.py               # Web scraping (robots.txt compliant)
@@ -160,7 +169,7 @@ root/
 
 ---
 
-## 🔄 Data Flow
+## Data Flow
 
 ### Complete User Journey
 
@@ -226,7 +235,7 @@ root/
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 
@@ -270,16 +279,18 @@ npm run dev
 
 ---
 
-## 📖 Usage
+## Usage
 
 ### Quick Start
 
 1. **Start Backend**
+
    ```bash
    cd backend && python app.py
    ```
 
 2. **Start Frontend**
+
    ```bash
    cd gofro && npm run dev
    ```
@@ -305,6 +316,7 @@ python create_test_resume.py
 ```
 
 This creates `test_resume.pdf` with:
+
 - Name: John Doe
 - Skills: Python, JavaScript, AI, React, etc.
 - Education: IIT Delhi
@@ -312,9 +324,10 @@ This creates `test_resume.pdf` with:
 
 ---
 
-## 🔌 API Documentation
+## API Documentation
 
 ### Base URL
+
 ```
 http://localhost:5000/api
 ```
@@ -322,11 +335,13 @@ http://localhost:5000/api
 ### Endpoints
 
 #### 1. Health Check
+
 ```http
 GET /api/health
 ```
 
 **Response:**
+
 ```json
 {
   "status": "ok",
@@ -335,15 +350,18 @@ GET /api/health
 ```
 
 #### 2. Upload Resume
+
 ```http
 POST /api/upload-resume
 Content-Type: multipart/form-data
 ```
 
 **Body:**
+
 - `file`: PDF file
 
 **Response:**
+
 ```json
 {
   "success": true,
@@ -359,12 +377,14 @@ Content-Type: multipart/form-data
 ```
 
 #### 3. Find Matches
+
 ```http
 POST /api/find-matches
 Content-Type: application/json
 ```
 
 **Body:**
+
 ```json
 {
   "profile_id": "uuid-string",
@@ -373,6 +393,7 @@ Content-Type: application/json
 ```
 
 **Response:**
+
 ```json
 {
   "success": true,
@@ -393,12 +414,14 @@ Content-Type: application/json
 ```
 
 #### 4. Generate Email
+
 ```http
 POST /api/generate-email
 Content-Type: application/json
 ```
 
 **Body:**
+
 ```json
 {
   "profile_id": "uuid-string",
@@ -408,6 +431,7 @@ Content-Type: application/json
 ```
 
 **Response:**
+
 ```json
 {
   "success": true,
@@ -416,19 +440,21 @@ Content-Type: application/json
   "body": "Hi Utkarsh,\n\nI'm John Doe...",
   "recipient": "utkarsh@adalat.ai",
   "facts_used": [
-    {"fact": "User skill: Python", "source": "Resume"},
-    {"fact": "Company: Adalat AI", "source": "Startup database"}
+    { "fact": "User skill: Python", "source": "Resume" },
+    { "fact": "Company: Adalat AI", "source": "Startup database" }
   ]
 }
 ```
 
 #### 5. Send Email (Test Mode)
+
 ```http
 POST /api/send-email
 Content-Type: application/json
 ```
 
 **Body:**
+
 ```json
 {
   "draft_id": "uuid-string",
@@ -439,6 +465,7 @@ Content-Type: application/json
 ```
 
 **Response:**
+
 ```json
 {
   "success": true,
@@ -449,11 +476,13 @@ Content-Type: application/json
 ```
 
 #### 6. Get Outreach Tracker
+
 ```http
 GET /api/outreach-tracker?profile_id=uuid-string
 ```
 
 **Response:**
+
 ```json
 {
   "success": true,
@@ -474,11 +503,12 @@ GET /api/outreach-tracker?profile_id=uuid-string
 
 ---
 
-## 📊 Data Schema
+## Data Schema
 
 ### CSV Data Structure
 
 **serper_filtered_emails.csv**
+
 ```csv
 rank,company,founders,domain,matched_founder_emails,other_non_generic_emails,candidate_patterns,status
 1,Adalat AI,Utkarsh Saxena,adalat.ai,,,utkarsh@adalat.ai;...,pattern_fallback
@@ -487,6 +517,7 @@ rank,company,founders,domain,matched_founder_emails,other_non_generic_emails,can
 ### JSON Database Structure
 
 **profiles.json**
+
 ```json
 {
   "uuid": {
@@ -501,6 +532,7 @@ rank,company,founders,domain,matched_founder_emails,other_non_generic_emails,can
 ```
 
 **matches.json**
+
 ```json
 {
   "profile_uuid": {
@@ -511,6 +543,7 @@ rank,company,founders,domain,matched_founder_emails,other_non_generic_emails,can
 ```
 
 **drafts.json**
+
 ```json
 {
   "draft_uuid": {
@@ -527,6 +560,7 @@ rank,company,founders,domain,matched_founder_emails,other_non_generic_emails,can
 ```
 
 **outreach.json**
+
 ```json
 {
   "outreach_uuid": {
@@ -541,44 +575,48 @@ rank,company,founders,domain,matched_founder_emails,other_non_generic_emails,can
 
 ---
 
-## 🛡️ Email Confidence Levels
+## Email Confidence Levels
 
-| Label | Meaning | Source | Reliability |
-|-------|---------|--------|-------------|
-| **Verified** ✅ | Found in public web search snippets | Serper API | High (80-90%) |
-| **Likely** 🔵 | Pattern matches verified email format at same domain | Pattern generation | Medium (60-70%) |
-| **Guess** ⚠️ | Pattern-only, catch-all domain, no verification | Pattern generation | Low (30-50%) |
+| Label    | Meaning                                              | Source             | Reliability     |
+| -------- | ---------------------------------------------------- | ------------------ | --------------- |
+| Verified | Found in public web search snippets                  | Serper API         | High (80-90%)   |
+| Likely   | Pattern matches verified email format at same domain | Pattern generation | Medium (60-70%) |
+| Guess    | Pattern-only, catch-all domain, no verification      | Pattern generation | Low (30-50%)    |
 
 ---
 
-## 🔐 Safety & Compliance
+## Safety & Compliance
 
 ### Test Mode Safety
+
 - All "sent" emails are only logged to database
 - No actual SMTP connections made
 - Real founders never contacted during demo
 - Test email address configurable via environment variable
 
 ### Data Privacy
+
 - Resume data stored locally only
 - No data shared with third parties
 - User can delete profile anytime
 - Clear attribution of all data sources
 
 ### Robots.txt Compliance
+
 - `scrap.py` checks robots.txt before crawling
 - 3-second delay between requests
 - User-agent identifies bot with contact email
 - Sites that forbid crawling are skipped
 
 ### Rate Limiting
+
 - 250 drafts per week (per methodology)
 - Prevents spam/abuse
 - Encourages thoughtful outreach
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 proofr/
@@ -632,106 +670,3 @@ proofr/
 ├── README.md                   # This file
 └── Proofr Assignment - Methodology Doc.md
 ```
-
----
-
-## 🧪 Testing
-
-### Manual Testing
-
-1. **Backend Health Check**
-   ```bash
-   curl http://localhost:5000/api/health
-   ```
-
-2. **Upload Resume**
-   ```bash
-   curl -X POST -F "file=@test_resume.pdf" http://localhost:5000/api/upload-resume
-   ```
-
-3. **Find Matches**
-   ```bash
-   curl -X POST http://localhost:5000/api/find-matches \
-     -H "Content-Type: application/json" \
-     -d '{"profile_id":"YOUR_ID","top_n":5}'
-   ```
-
-### Test Data
-
-Use `create_test_resume.py` to generate a sample resume with:
-- Realistic skills (Python, AI, React)
-- Top-tier education (IIT Delhi)
-- Relevant experience (Tech Startup)
-
----
-
-## 🚧 Roadmap
-
-### Phase 1: MVP ✅ (Current)
-- [x] Resume parsing
-- [x] Basic matching algorithm
-- [x] Email template generation
-- [x] Test mode sending
-- [x] Outreach tracking
-
-### Phase 2: Enhanced Matching
-- [ ] Integrate RAG pipeline (`ingestion/` folder)
-- [ ] Semantic search with embeddings
-- [ ] Cross-encoder reranking (`reranker.py`)
-- [ ] Hybrid search (keyword + semantic)
-
-### Phase 3: Production Ready
-- [ ] PostgreSQL database (replace JSON)
-- [ ] User authentication (JWT)
-- [ ] Real SMTP email sending
-- [ ] Email verification before send
-- [ ] Rate limiting per user
-- [ ] Reply detection & auto-status update
-
-### Phase 4: Advanced Features
-- [ ] LinkedIn integration
-- [ ] Company enrichment API
-- [ ] A/B testing for templates
-- [ ] Analytics dashboard
-- [ ] Calendar integration for follow-ups
-
----
-
-## 🤝 Contributing
-
-This is an assignment project. For educational purposes only.
-
----
-
-## 📄 License
-
-This project is part of the Proofr assignment. All rights reserved.
-
----
-
-## 🙏 Acknowledgments
-
-- **Data Sources**: Y Combinator, HN hiring threads, VC portfolio pages, Wikidata
-- **Email Verification**: AfterShip email-verifier library
-- **Search API**: Serper.dev
-- **UI Inspiration**: Mapped.com, Cred flashlight effect
-- **Methodology**: Detailed in `Proofr Assignment - Methodology Doc.md`
-
----
-
-## 📞 Support
-
-For questions or issues:
-1. Check the [Methodology Document](./Proofr%20Assignment%20-%20Methodology%20Doc.md)
-2. Review API logs in terminal
-3. Check browser console for frontend errors
-
----
-
-<div align="center">
-
-**Built with ❤️ for India's Startup Ecosystem**
-
-[⬆ Back to Top](#-proofr---smart-cold-outreach-for-indian-startups)
-
-</div>
